@@ -20,7 +20,8 @@
   ];
   // Pages written in every language, the blog included. The legal pages exist in English
   // and Spanish only.
-  var PAGES = ['index.html', 'demo.html', 'features.html', 'how-it-works.html', 'pricing.html', 'faq.html', 'support.html', 'contact.html'];
+  var PAGES = ['index.html', 'demo.html', 'features.html', 'how-it-works.html', 'pricing.html', 'faq.html', 'support.html', 'contact.html',
+    'returns.html', 'returns-guide.html', 'returns-faq.html', 'returns-changelog.html'];
   var SPANISH_TOO = ['privacy.html', 'terms.html', 'accessibility.html'];
   var KEY = 'binsusa_lang';
 

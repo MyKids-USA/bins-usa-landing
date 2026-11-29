@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<!-- Written by build-langs.mjs from /returns-guide.html. Edit that page, not this one. -->
+<html lang="it" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <script>window.BINS_T = {"Bins-USA — Shopify Warehouse Bin Management":"Bins-USA — Gestione delle ubicazioni di magazzino per Shopify","Organize your Shopify warehouse with bins, scan products, generate pick lists, and track inventory — all in one app.":"Organizza il magazzino Shopify con le ubicazioni, scansiona i prodotti, genera liste di prelievo e tieni d’occhio le giacenze, tutto in un’unica app.","Sending…":"Invio in corso…","✅ Thank you! We have your message and will reply to {email} within 24 hours.":"✅ Grazie! Abbiamo ricevuto il tuo messaggio e risponderemo a {email} entro 24 ore.","Could not send. Email us at sales@bins-usa.com.":"Invio non riuscito. Scrivici a sales@bins-usa.com.","Tell us a little more — at least 10 characters.":"Raccontaci qualcosa in più: almeno 10 caratteri.","Started: ":"Iniziato: ","Already tried: ":"Già provato: ","Urgency: ":"Urgenza: ","✅ \u003cstrong>Got it.\u003c/strong>\u003cbr/>We will reply to {email}. 🔴 Critical cases are handled first.":"✅ \u003cstrong>Ricevuto.\u003c/strong>\u003cbr/>Risponderemo a {email}. I casi 🔴 critici hanno la precedenza.","Example: scanning a product into bin A-03 says \"not found\", but the product does exist in Shopify.":"Esempio: scansionando un prodotto nell’ubicazione A-03 l’app dice «non trovato», ma il prodotto esiste in Shopify.","Today, yesterday, after the last update…":"Oggi, ieri, dopo l’ultimo aggiornamento…","Reloaded the page, reinstalled…":"Ho ricaricato la pagina, reinstallato…","🎥 Talk to Katya":"🎥 Parla con Katya","Connecting…":"Connessione…","⏹ End call":"⏹ Chiudi","I couldn't reach your microphone — check the permission, or type below.":"Non riesco ad accedere al microfono: controlla il permesso o scrivimi qui sotto.","I couldn't start the video just now. Type your question and I'll answer anyway.":"Non riesco ad avviare il video adesso. Scrivi la tua domanda e ti rispondo lo stesso.","Katya is typing…":"Katya sta scrivendo…","I couldn't answer just now. Email us at sales@bins-usa.com.":"Non riesco a rispondere adesso. Scrivici a sales@bins-usa.com.","Bins-USA assistant":"Assistente di Bins-USA","Type your question…":"Scrivi la tua domanda…","Speak, or type here and Katya answers out loud…":"Parla, oppure scrivi qui e Katya ti risponde a voce…","Chats are saved to help us answer you better.":"Salviamo le conversazioni per risponderti meglio.","Hi! 👋 I'm Katya. Ask me anything about Bins-USA — plans, features, or how to get started.":"Ciao! 👋 Sono Katya. Chiedimi quello che vuoi su Bins-USA: piani, funzionalità o come iniziare.","Questions about Bins-USA? I am happy to help. 👋":"Domande su Bins-USA? Ti aiuto volentieri. 👋","Language":"Lingua","A Shopify order page with the Bins-USA block, showing the line item and BIN 001":"Una pagina d’ordine Shopify con il blocco Bins-USA, che mostra l’articolo e BIN 001","Bins-USA Returns: returns and exchanges for Shopify with your own branded portal, prepaid return labels, refunds, store credit and exchanges.":"Bins-USA Returns: resi e cambi per Shopify con il tuo portale personalizzato, etichette di reso prepagate, rimborsi, credito del negozio e cambi.","How to set up Bins-USA Returns: install, add the theme blocks, connect return labels, set your policy and automation, and review returns.":"Come configurare Bins-USA Returns: installa l’app, aggiungi i blocchi del tema, collega le etichette di reso, imposta la politica e l’automazione ed esamina i resi.","Questions and answers about Bins-USA Returns: return window, final sale, exchanges, store credit, currencies, labels, automation and privacy.":"Domande e risposte su Bins-USA Returns: finestra di reso, vendita finale, cambi, credito del negozio, valute, etichette, automazione e privacy.","What is new in Bins-USA Returns, newest first.":"Le novità di Bins-USA Returns, dalla più recente."};</script>
+  <script src="/lang.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guida alla configurazione dei resi — Bins-USA</title>
+  <!-- Have I Been Pwned domain ownership: proves bins-usa.com is ours so breach
+       notifications for this domain reach us. Removing it un-verifies the domain. -->
+  <meta name="hibp-verify" content="dweb_a3cx516stk4rloobrm09oz3s" />
+  <meta name="description" content="Come configurare Bins-USA Returns: installa l’app, aggiungi i blocchi del tema, collega le etichette di reso, imposta la politica e l’automazione ed esamina i resi." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="https://cdn.shopify.com/s/files/1/0598/3312/2968/files/favicon_3502c043-d157-46db-b9b0-b9425a5402d8.png?v=1777043751" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; color: #1e293b; background: #fff; }
+
+    /* NAV */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: #fff; border-bottom: 2px solid #e2e8f0; box-shadow: 0 2px 0 0 #EAB308; padding: 0 40px; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 800; color: #1e293b; }
+    .nav-logo span { color: #EAB308; }
+    .nav-links { display: flex; gap: 32px; }
+    .nav-links a { text-decoration: none; color: #64748b; font-size: 14px; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: #1e293b; }
+    .nav-cta { background: #2563eb; color: #fff; padding: 10px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background 0.2s; }
+    .nav-cta:hover { background: #1d4ed8; }
+
+    /* HERO */
+    .hero { padding: 140px 40px 80px; text-align: center; background: linear-gradient(180deg, #f8fafc 0%, #fff 100%); }
+    .hero-badge { display: inline-block; background: #fef9c3; color: #854d0e; padding: 6px 16px; border-radius: 999px; font-size: 13px; font-weight: 600; margin-bottom: 24px; border: 1px solid #fde047; }
+    .hero h1 { font-size: clamp(36px, 6vw, 64px); font-weight: 800; line-height: 1.1; margin-bottom: 24px; }
+    .hero h1 span { color: #2563eb; }
+    .hero p { font-size: 20px; color: #64748b; max-width: 600px; margin: 0 auto 40px; line-height: 1.6; }
+    .hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary { background: #2563eb; color: #fff; padding: 16px 32px; border-radius: 10px; font-size: 16px; font-weight: 700; text-decoration: none; transition: all 0.2s; display: flex; align-items: center; gap: 8px; }
+    .btn-primary:hover { background: #1d4ed8; transform: translateY(-1px); }
+    .btn-secondary { background: #fff; color: #1e293b; padding: 16px 32px; border-radius: 10px; font-size: 16px; font-weight: 600; text-decoration: none; border: 2px solid #e2e8f0; transition: all 0.2s; }
+    .btn-secondary:hover { border-color: #2563eb; color: #2563eb; }
+    .hero-stats { display: flex; gap: 48px; justify-content: center; margin-top: 64px; flex-wrap: wrap; }
+    .hero-stat { text-align: center; }
+    .hero-stat strong { display: block; font-size: 32px; font-weight: 800; color: #1e293b; }
+    .hero-stat span { font-size: 14px; color: #64748b; }
+
+    /* FEATURES */
+    .section { padding: 80px 40px; max-width: 1200px; margin: 0 auto; }
+    .section-label { text-align: center; font-size: 13px; font-weight: 600; color: #2563eb; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px; }
+    .section-title { text-align: center; font-size: clamp(28px, 4vw, 40px); font-weight: 800; margin-bottom: 16px; }
+    .section-subtitle { text-align: center; font-size: 18px; color: #64748b; max-width: 600px; margin: 0 auto 64px; }
+    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .video-wrap { position: relative; width: 100%; max-width: 900px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; box-shadow: 0 16px 48px rgba(15,23,42,0.16); border: 1px solid #e2e8f0; }
+    .video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .feature-card { background: #f8fafc; border-radius: 16px; padding: 32px; border: 1px solid #e2e8f0; transition: all 0.2s; }
+    .feature-card:hover { border-color: #2563eb; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(37,99,235,0.1); }
+    .feature-icon { font-size: 36px; margin-bottom: 16px; }
+    .feature-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .feature-card p { font-size: 14px; color: #64748b; line-height: 1.6; }
+    .feature-badge { display: inline-block; background: #faf5ff; color: #7c3aed; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; margin-top: 12px; border: 1px solid #e9d5ff; }
+    .feature-badge.plus { background: #f0fdfa; color: #0f766e; border-color: #99f6e4; }
+    .feature-badge.basic { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+
+    /* HOW IT WORKS */
+    .how-section { background: #f8fafc; padding: 80px 40px; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; max-width: 1200px; margin: 0 auto; }
+    .step { text-align: center; }
+    .step-number { width: 56px; height: 56px; background: #2563eb; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 800; margin: 0 auto 20px; }
+    .step h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .step p { font-size: 14px; color: #64748b; line-height: 1.6; }
+
+    /* PRICING */
+    /* Five plans on one row on a desktop. auto-fit with a 250px floor dropped WMS Cloud
+       to a second line, which read as an afterthought rather than the top of the range.
+       Fixed five columns, a wider container and tighter padding keep them level; the
+       media queries below step down to 3, then 2, then 1 as the screen narrows. */
+    .pricing-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; max-width: 1600px; margin: 0 auto; align-items: stretch; }
+    .pricing-card { border-radius: 16px; padding: 28px 22px; border: 2px solid #e2e8f0; position: relative; display: flex; flex-direction: column; }
+    @media (max-width: 1560px) { .pricing-grid { grid-template-columns: repeat(3, 1fr); max-width: 1100px; } }
+    @media (max-width: 1000px) { .pricing-grid { grid-template-columns: repeat(2, 1fr); max-width: 760px; } }
+    @media (max-width: 700px)  { .pricing-grid { grid-template-columns: 1fr; max-width: 420px; } }
+    .pricing-card.popular { border-color: #2563eb; background: #eff6ff; }
+    .pricing-card.plus { border-color: #0d9488; background: #f0fdfa; }
+    .pricing-card.pro { border-color: #9333ea; background: #faf5ff; }
+    .pricing-card.enterprise { border-color: #EAB308; background: #fefce8; }
+    .pricing-badge { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: #2563eb; color: #fff; padding: 4px 16px; border-radius: 999px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+    .pricing-badge.plus { background: #0d9488; }
+    .pricing-badge.pro { background: #9333ea; }
+    .pricing-badge.enterprise { background: #EAB308; color: #1e293b; }
+    .pricing-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
+    /* Fixed heights per zone so the feature lists all start on the same line. Without
+       them WMS Cloud (no price) and Free (no annual line) shift everything up. */
+    .price { font-size: 42px; font-weight: 800; margin: 16px 0 4px; min-height: 56px; }
+    .price span { font-size: 16px; font-weight: 500; color: #64748b; }
+    .price-note { font-size: 13px; color: #64748b; margin: -2px 0 14px; min-height: 18px; }
+    .pricing-desc { font-size: 13px; color: #64748b; margin-bottom: 20px; line-height: 1.45; min-height: 56px; }
+    .pricing-features { list-style: none; margin-bottom: 24px; flex: 1; }
+    .pricing-features li { font-size: 13px; padding: 5px 0; line-height: 1.4; border-bottom: 1px solid rgba(0,0,0,0.05); display: flex; align-items: center; gap: 8px; }
+    .pricing-features li:last-child { border-bottom: none; }
+    .btn-plan { display: block; text-align: center; padding: 14px; border-radius: 10px; font-size: 15px; font-weight: 700; text-decoration: none; transition: all 0.2s; margin-top: auto; }
+    .btn-plan.basic { background: #2563eb; color: #fff; }
+    .btn-plan.basic:hover { background: #1d4ed8; }
+    .btn-plan.pro { background: #9333ea; color: #fff; }
+    .btn-plan.pro:hover { background: #7c3aed; }
+    .btn-plan.enterprise { background: #EAB308; color: #1e293b; }
+    .btn-plan.enterprise:hover { background: #ca8a04; }
+
+    /* FAQ */
+    .faq-section { background: #f8fafc; padding: 80px 40px; }
+    .faq-grid { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+    .faq-item { background: #fff; border-radius: 12px; padding: 24px; border: 1px solid #e2e8f0; }
+    .faq-item h4 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .faq-item p { font-size: 14px; color: #64748b; line-height: 1.6; }
+
+    /* FOOTER */
+    footer { background: #1e293b; color: #fff; padding: 48px 40px; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; }
+    .footer-logo { font-size: 20px; font-weight: 800; }
+    .footer-logo span { color: #EAB308; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+    .footer-links a { color: #94a3b8; font-size: 14px; text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: #fff; }
+    .footer-copy { color: #64748b; font-size: 13px; width: 100%; text-align: center; margin-top: 24px; border-top: 1px solid #334155; padding-top: 24px; }
+
+    @media (max-width: 768px) {
+      nav { padding: 0 20px; }
+      .nav-links { display: none; }
+      .hero { padding: 100px 20px 60px; }
+      .section { padding: 60px 20px; }
+      .how-section, .faq-section { padding: 60px 20px; }
+      footer { padding: 40px 20px; }
+    }
+
+    /* ── Accessibility (WCAG 2.2 AA) ── */
+    .skip-link { position: absolute; left: -9999px; top: 0; z-index: 100000; background: #2563eb; color: #fff; padding: 10px 16px; border-radius: 0 0 8px 0; font: 700 14px/1 'Inter', system-ui, sans-serif; text-decoration: none; }
+    .skip-link:focus { left: 0; }
+    a:focus-visible, button:focus-visible, [tabindex]:focus-visible, iframe:focus-visible { outline: 3px solid #1e3a8a; outline-offset: 2px; border-radius: 4px; }
+    .a11y-contrast { filter: contrast(1.25); }
+    .a11y-links a { text-decoration: underline !important; }
+    .a11y-reduce *, .a11y-reduce *::before, .a11y-reduce *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+    #a11y-btn { position: fixed; left: 20px; bottom: 20px; z-index: 99990; width: 52px; height: 52px; border-radius: 50%; border: none; cursor: pointer; background: #1e3a8a; color: #fff; font-size: 26px; box-shadow: 0 10px 30px rgba(15,23,42,.35); }
+    #a11y-panel { position: fixed; left: 20px; bottom: 84px; z-index: 99991; width: 288px; max-width: calc(100vw - 40px); background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; box-shadow: 0 24px 60px rgba(0,0,0,.3); padding: 16px; color: #0f172a; font-size: 14px; }
+    #a11y-panel h2 { font-size: 16px; margin: 0 0 12px; }
+    .a11y-row { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 11px 13px; margin-bottom: 8px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; cursor: pointer; font-size: 14px; font-weight: 700; color: #1e293b; }
+    .a11y-row[aria-pressed=true] { border-color: #2563eb; background: #eff6ff; }
+    .a11y-size { flex: 1; padding: 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; font-size: 16px; font-weight: 800; cursor: pointer; }
+    .a11y-reset { width: 100%; margin-top: 6px; padding: 10px; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; font-weight: 700; color: #475569; cursor: pointer; }
+    .a11y-statement { max-width: 760px; margin: 0 auto; padding: 0 20px 40px; color: #64748b; font-size: 13.5px; line-height: 1.6; text-align: center; }
+    .a11y-statement h2 { color: #1e293b; font-size: 18px; margin-bottom: 8px; }
+    .a11y-statement a { color: #2563eb; }
+
+    /* RETURNS (Bins-USA Returns pages) */
+    .rt-subnav { margin-top: 64px; background: #fff; border-bottom: 1px solid #e2e8f0; padding: 12px 40px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; }
+    .rt-subnav a { color: #64748b; font-size: 14px; font-weight: 600; text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+    .rt-subnav a:hover { color: #1e293b; }
+    .rt-subnav a.on { color: #1e293b; border-bottom-color: #EAB308; }
+    .rt-hero { padding-top: 72px; }
+    .rt-note { font-size: 14px !important; color: #64748b; margin: 20px auto 0 !important; }
+    .rt-doc { max-width: 860px; margin: 0 auto; padding: 56px 40px 24px; }
+    .rt-doc > h1 { font-size: clamp(30px, 5vw, 44px); font-weight: 800; line-height: 1.15; margin-bottom: 14px; }
+    .rt-doc > p.lead { font-size: 18px; color: #64748b; line-height: 1.6; margin-bottom: 32px; }
+    .rt-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; margin-bottom: 20px; }
+    .rt-card h2 { font-size: 20px; font-weight: 800; margin-bottom: 10px; }
+    .rt-card p, .rt-card li { font-size: 15px; color: #475569; line-height: 1.65; }
+    .rt-card p + p, .rt-card p + ul, .rt-card p + ol, .rt-card ul + p, .rt-card ol + p { margin-top: 10px; }
+    .rt-card ul, .rt-card ol { padding-left: 1.3em; }
+    .rt-card li + li { margin-top: 6px; }
+    .rt-card a, .faq-item a, .rt-doc a { color: #2563eb; }
+    .rt-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .rt-link { display: block; text-decoration: none; color: inherit; background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; transition: all 0.2s; }
+    .rt-link:hover { border-color: #2563eb; box-shadow: 0 8px 24px rgba(37,99,235,0.1); }
+    .rt-link h3 { font-size: 17px; font-weight: 700; margin-bottom: 6px; color: #1e293b; }
+    .rt-link p { font-size: 14px; color: #64748b; line-height: 1.6; }
+    .rt-entry { border-left: 3px solid #EAB308; padding: 4px 0 4px 20px; margin-bottom: 32px; }
+    .rt-date { display: inline-block; background: #fef9c3; color: #854d0e; border: 1px solid #fde047; border-radius: 999px; padding: 3px 12px; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+    .rt-entry h2 { font-size: 19px; font-weight: 800; margin-bottom: 8px; }
+    .rt-entry li { font-size: 15px; color: #475569; line-height: 1.65; }
+    .rt-entry ul { padding-left: 1.3em; }
+    .rt-entry li + li { margin-top: 6px; }
+    .rt-help { text-align: center; padding: 8px 20px 64px; }
+    .rt-help p { color: #64748b; font-size: 15px; margin-bottom: 18px; line-height: 1.6; }
+    #returns-video { margin: 0 auto 0; }
+    @media (max-width: 768px) {
+      .rt-subnav { padding: 10px 16px; gap: 6px 16px; }
+      .rt-hero { padding-top: 48px; }
+      .rt-doc { padding: 40px 16px 16px; }
+      .rt-card { padding: 20px 18px; }
+    }
+  </style>
+<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-716NJK0VCG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-716NJK0VCG');
+  </script>
+  <!-- hreflang:start -->
+  <link rel="alternate" hreflang="en" href="https://bins-usa.com/returns-guide.html" />
+  <link rel="alternate" hreflang="es" href="https://bins-usa.com/es/returns-guide.html" />
+  <link rel="alternate" hreflang="fr" href="https://bins-usa.com/fr/returns-guide.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://bins-usa.com/pt-BR/returns-guide.html" />
+  <link rel="alternate" hreflang="de" href="https://bins-usa.com/de/returns-guide.html" />
+  <link rel="alternate" hreflang="it" href="https://bins-usa.com/it/returns-guide.html" />
+  <link rel="alternate" hreflang="nl" href="https://bins-usa.com/nl/returns-guide.html" />
+  <link rel="alternate" hreflang="ja" href="https://bins-usa.com/ja/returns-guide.html" />
+  <link rel="alternate" hreflang="ko" href="https://bins-usa.com/ko/returns-guide.html" />
+  <link rel="alternate" hreflang="zh" href="https://bins-usa.com/zh/returns-guide.html" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://bins-usa.com/zh-Hant/returns-guide.html" />
+  <link rel="alternate" hreflang="hi" href="https://bins-usa.com/hi/returns-guide.html" />
+  <link rel="alternate" hreflang="bn" href="https://bins-usa.com/bn/returns-guide.html" />
+  <link rel="alternate" hreflang="ur" href="https://bins-usa.com/ur/returns-guide.html" />
+  <link rel="alternate" hreflang="ar" href="https://bins-usa.com/ar/returns-guide.html" />
+  <link rel="alternate" hreflang="he" href="https://bins-usa.com/he/returns-guide.html" />
+  <link rel="alternate" hreflang="x-default" href="https://bins-usa.com/returns-guide.html" />
+<!-- hreflang:end -->
+  <link rel="canonical" href="https://bins-usa.com/it/returns-guide.html" />
+</head><body>
+  <a class="skip-link" href="#maincontent">Vai al contenuto</a>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo"><img src="https://cdn.shopify.com/s/files/1/0598/3312/2968/files/logo-bins-Usa.png?v=1777043752" alt="Bins-USA" style="height:56px;object-fit:contain;" /></div>
+    <div class="nav-links">
+      <a href="/it/">Home</a>
+      <a href="/it/demo.html">Demo</a>
+      <a href="/it/features.html">Funzionalità</a>
+      <a href="/it/how-it-works.html">Come funziona</a>
+      <a href="/it/pricing.html">Prezzi</a>
+      <a href="/it/faq.html">FAQ</a>
+      <a href="/it/blog/">Blog</a>
+    </div>
+    <div style="display:flex;align-items:center;gap:12px">
+      <select id="langPick" aria-label="Lingua"
+              style="padding:6px 10px;border:1px solid #e2e8f0;border-radius:8px;background:#fff;cursor:pointer;font-size:13px;font-weight:700;color:#1e293b;max-width:170px"></select>
+    </div>
+  </nav>
+
+  <main id="maincontent" tabindex="-1">
+  <div class="rt-subnav" role="navigation">
+    <a href="/it/returns.html">Bins-USA Returns</a>
+    <a href="/it/returns-guide.html" class="on" aria-current="page">Guida alla configurazione dei resi</a>
+    <a href="/it/returns-faq.html">FAQ sui resi</a>
+    <a href="/it/returns-changelog.html">Registro delle modifiche dei resi</a>
+  </div>
+  <div class="rt-doc">
+    <div class="section-label" style="text-align:left">Bins-USA Returns</div>
+    <h1>Configura Bins-USA Returns</h1>
+    <p class="lead">Dall’installazione al tuo primo reso, passo dopo passo. I nomi qui sotto sono quelli che vedi nell’app e nell’admin di Shopify.</p>
+    <div class="rt-card">
+      <h2>1. Installa l’app</h2>
+      <p>Installa Bins-USA Returns dallo Shopify App Store e approva le autorizzazioni richieste. L’app si apre all’interno dell’admin di Shopify, con il nome del tuo negozio e la tua e-mail già inseriti.</p>
+      <p>L’app segue la lingua del tuo admin di Shopify, in una qualsiasi delle 16 lingue. Per sceglierne un’altra, vai su Impostazioni → Lingua.</p>
+      <p>Quando una nuova versione ha bisogno di più autorizzazioni, un banner indica “Bins-USA Returns ha bisogno di nuove autorizzazioni”. Premi Aggiorna autorizzazioni: basta un clic.</p>
+    </div>
+    <div class="rt-card">
+      <h2>2. Configura il tuo negozio con un clic</h2>
+      <p>Apri Kit di link → Configura il tuo negozio. Ogni riga ha un pulsante che fa il lavoro per te:</p>
+      <ul>
+        <li><b>Link nel menu del tuo negozio</b>: aggiunge “Resi e cambi” e “Traccia ordine” al menu del footer.</li>
+        <li><b>Una pagina “Resi e cambi”</b>: crea nel tuo negozio una pagina con il pulsante dei resi e un link “Traccia il tuo ordine”.</li>
+        <li><b>Pulsanti nel tuo tema</b>: apre l’editor del tema con il blocco già aggiunto. Premi Salva.</li>
+        <li><b>WMS Cloud collegato</b>: facoltativo, per le giacenze reali delle ubicazioni, gli RMA e le etichette prepagate.</li>
+      </ul>
+      <p>Ogni passaggio riceve un segno di spunta verde quando è completato. Premi ↻ Controlla di nuovo per verificare ancora. La Guida alla configurazione nel menu a sinistra elenca ogni passaggio, dalla tua politica fino a provare tu stesso un reso.</p>
+    </div>
+    <div class="rt-card">
+      <h2>3. Aggiungi i blocchi del tema a mano</h2>
+      <p>Bins-USA Returns aggiunge due blocchi al tuo tema: “Resi e cambi”, che apre il tuo portale resi, e “Pulsante tracciamento”, che apre la tua pagina di tracking. Funzionano con qualsiasi tema Online Store 2.0 e non modificano il codice del tema.</p>
+      <ol>
+        <li>Nell’admin di Shopify, vai su Negozio online → Temi e premi Personalizza sul tema attivo.</li>
+        <li>Apri la pagina in cui vuoi il pulsante, ad esempio la home page o la tua pagina dei resi.</li>
+        <li>Premi Aggiungi blocco all’interno di una sezione, oppure Aggiungi sezione, e apri la scheda App.</li>
+        <li>Scegli “Resi e cambi” o “Pulsante tracciamento”.</li>
+        <li>Se vuoi, modifica il titolo, il testo del pulsante, i colori e l’allineamento nelle impostazioni del blocco.</li>
+        <li>Premi Salva.</li>
+      </ol>
+      <p>Per rimuovere un pulsante, seleziona il blocco nell’editor del tema, premi Rimuovi blocco, poi Salva. Disinstallando l’app i blocchi vengono rimossi dal tuo tema.</p>
+    </div>
+    <div class="rt-card">
+      <h2>4. Scegli come creare le etichette di reso</h2>
+      <p>In Impostazioni, usa una di queste opzioni:</p>
+      <ul>
+        <li><b>Shippo o EasyPost</b>: in Etichette di reso, premi Collega Shippo (approvi in Shippo e torni subito indietro), oppure Usa EasyPost e incolla la tua chiave API. Quando approvi una richiesta, l’app acquista l’etichetta di reso prepagata più economica e la invia al cliente via e-mail. Le spese di spedizione vengono addebitate sul tuo account del corriere.</li>
+        <li><b>WMS Cloud</b>: in WMS Cloud, premi Collega WMS Cloud. Approvando una richiesta si apre il relativo RMA in WMS Cloud e si acquista l’etichetta prepagata, e i cambi usano le giacenze reali delle ubicazioni. Incluso nei piani Growth e Pro.</li>
+        <li><b>Shopify Shipping</b>: se nessuno dei due è collegato, acquisti l’etichetta in Shopify. L’app ti invia un’e-mail quando un reso ha bisogno di un’etichetta, con un pulsante per l’ordine, e l’etichetta torna nell’app da sola. Shopify Shipping è disponibile negli Stati Uniti, in Canada e in pochi altri paesi.</li>
+      </ul>
+      <p>Viene usato prima WMS Cloud, poi Shippo o EasyPost. Un’etichetta Shippo o EasyPost che nessuno usa viene rimborsata il giorno 25, dopo un promemoria al cliente il giorno 20, e l’etichetta di una richiesta annullata viene rimborsata subito.</p>
+      <p>Puoi anche lasciare che i clienti spediscano da soli: il portale offre “Preferisco spedirlo io” con il tuo indirizzo di reso e chiede il loro numero di tracking.</p>
+    </div>
+    <div class="rt-card">
+      <h2>5. Imposta la tua politica di reso e il tuo brand</h2>
+      <p>In Impostazioni → Politica di reso decidi cosa possono restituire i clienti e quanto costa loro. Il portale la applica. Le impostazioni predefinite:</p>
+      <ul>
+        <li>Finestra di reso: 30 giorni, calcolati dalla consegna quando Shopify la conosce, altrimenti dalla spedizione.</li>
+        <li>Commissione di riassortimento: 15%, solo quando il motivo è “Ho cambiato idea”. Sei tu a scegliere i motivi.</li>
+        <li>I danni devono essere segnalati entro 72 ore dalla consegna, con foto.</li>
+        <li>I prodotti con il tag final-sale non possono essere restituiti. In Esclusioni aggiungi i tuoi tag, i tag degli ordini e i canali di vendita; gli ordini dei marketplace come Amazon, eBay, Walmart, Etsy o TikTok Shop sono esclusi.</li>
+        <li>Opzioni: etichetta di reso gratuita, solo Stati Uniti, rimborsi, cambi di taglia/colore, credito del negozio e approvazione automatica. Il credito del negozio è disattivato finché non lo attivi; puoi aggiungere un bonus, per impostazione predefinita al massimo un bonus per cliente ogni 12 mesi, fino a $25.</li>
+      </ul>
+      <p>In Impostazioni → Portale e branding, aggiungi il logo, il colore dei pulsanti, il nome del negozio e l’e-mail di assistenza, e scegli il link del tuo portale. Le modifiche si applicano alle nuove richieste.</p>
+    </div>
+    <div class="rt-card">
+      <h2>6. Automazione</h2>
+      <p>Impostazioni → Automazione ti fa risparmiare clic. Non si applica mai ai clienti che restituiscono spesso.</p>
+      <ul>
+        <li><b>Lascia che il cliente tenga articoli di valore fino a ($)</b>: quando approvi un rimborso o un credito del negozio così piccolo, il cliente tiene l’articolo: nessuna etichetta, nessun costo di spedizione. Scegli tu i motivi a cui si applica. 0 lo disattiva.</li>
+        <li><b>Paga automaticamente</b>: quando il corriere scansiona l’etichetta di reso, oppure quando il reso arriva. Il rimborso, il credito del negozio o l’ordine di cambio vengono creati secondo la scelta del cliente. Un articolo che il cliente tiene viene pagato al momento dell’approvazione.</li>
+        <li><b>Clienti che restituiscono spesso</b> (in Politica di reso): per impostazione predefinita un cliente viene segnalato quando raggiunge 3 richieste negli ultimi 180 giorni. Per le sue nuove richieste scegli: solo segnalarlo nella posta in arrivo, attendere sempre il tuo esame oppure non accettare resi online da lui.</li>
+      </ul>
+      <p>Un’etichetta acquistata con una chiave di test di Shippo o EasyPost non viene mai tracciata, quindi non avvia mai un pagamento.</p>
+    </div>
+    <div class="rt-card">
+      <h2>7. Esamina i resi nella Posta in arrivo</h2>
+      <p>Le nuove richieste compaiono nella Posta in arrivo, dalla più recente. Fai clic su una per aprirla.</p>
+      <ol>
+        <li>Premi <b>Approva</b> o <b>Rifiuta</b>. Una nota per il cliente è facoltativa, ma obbligatoria per rifiutare.</li>
+        <li>Con un servizio di etichette collegato, l’etichetta viene acquistata e inviata via e-mail quando approvi. Con Shopify Shipping, premi Crea etichetta in Shopify.</li>
+        <li>Segui il pacco: la richiesta passa a In transito quando il corriere scansiona l’etichetta.</li>
+        <li>Quando arriva, premi <b>Segna come ricevuto</b>. Con WMS Cloud o Bins-USA Lite gli articoli tornano in magazzino.</li>
+        <li>Poi premi <b>Rimborsa in Shopify</b>, <b>Emetti credito del negozio</b> o <b>Crea ordine di cambio</b>, secondo la scelta del cliente. Con i pagamenti automatici attivi, avviene da solo.</li>
+      </ol>
+      <p>Filtra l’elenco per stato: Da esaminare, Serve un’etichetta, Approvata, Etichetta pronta, In transito, Ricevuto, Rimborsata, Credito del negozio, Cambiato e altri.</p>
+    </div>
+    <div class="rt-card">
+      <h2>8. Blocca un cliente</h2>
+      <p>Apri una delle sue richieste e premi Blocca questo cliente, oppure aggiungi la sua e-mail in Impostazioni → Politica di reso → Clienti bloccati. Può ancora vedere i suoi ordini e il tracking, ma non può avviare un reso online, e le sue richieste aperte restano come sono. Premi Sblocca questo cliente per annullare.</p>
+    </div>
+    <div class="rt-card">
+      <h2>9. Avvisi via e-mail</h2>
+      <p>In Impostazioni → Avvisi via e-mail, scegli chi nel tuo negozio viene informato dei resi, e in quale lingua:</p>
+      <ul>
+        <li><b>Invia gli avvisi a</b>: fino a 3 e-mail, separate da virgole. Se vuoto: la tua e-mail di assistenza.</li>
+        <li><b>Lingua degli avvisi</b>: una qualsiasi delle 16 lingue.</li>
+        <li><b>Inviami un’e-mail per ogni nuovo reso</b>: gli articoli, i motivi, cosa vuole il cliente e un pulsante per il reso.</li>
+        <li><b>Inviami un’e-mail quando un reso ha bisogno di un’etichetta</b>, per le etichette di Shopify Shipping, con un promemoria dopo le ore che imposti.</li>
+      </ul>
+      <p>In E-mail di spedizione attivi le e-mail ai tuoi clienti: Spedito, In consegna, Consegnato e Problema di consegna, con il tuo logo e il tuo colore. Con Spedito attivo, disattiva la Conferma di spedizione di Shopify, così i clienti ricevono una sola e-mail.</p>
+    </div>
+    <div class="rt-card">
+      <h2>10. Kit di link</h2>
+      <p>Il Kit di link contiene tutto ciò che serve ai clienti per trovare il tuo portale:</p>
+      <ul>
+        <li>Il link del portale e il link di tracking, con i pulsanti Copia e Apri.</li>
+        <li>Un codice QR per il tuo portale, con Scarica QR.</li>
+        <li>Il testo per l’e-mail Conferma dell’ordine di Shopify (un link “Avvia un reso o un cambio” con il numero d’ordine già inserito), per l’e-mail Conferma di spedizione (un link “Traccia il tuo ordine”) e per il documento di trasporto (il link del portale e il codice QR). Shopify non permette alle app di modificarli: premi Copia testo, poi Apri in Shopify, e incolla.</li>
+        <li>L’HTML del pulsante per qualsiasi altra pagina.</li>
+      </ul>
+    </div>
+    <p>Altre risposte nelle <a href="/it/returns-faq.html">FAQ di Bins-USA Returns</a>.</p>
+  </div>
+  <section class="rt-help">
+    <p>Domande? Scrivi a <a href="mailto:sales@bins-usa.com">sales@bins-usa.com</a> o usa il modulo di contatto. Rispondiamo entro 24 ore, dal lunedì al venerdì.</p>
+    <a href="/it/contact.html" class="btn-plan basic" style="display:inline-block;padding:14px 28px;max-width:340px">Contattaci</a>
+  </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo"><img src="https://cdn.shopify.com/s/files/1/0598/3312/2968/files/logo-bins-Usa.png?v=1777043752" alt="Bins-USA" style="height:44px;object-fit:contain;background:#fff;padding:8px 14px;border-radius:10px;display:block;" /></div>
+      <div class="footer-links">
+        <a href="/it/features.html">Funzionalità</a>
+        <a href="/it/pricing.html">Prezzi</a>
+        <a href="/it/faq.html">FAQ</a>
+        <a href="/it/returns.html">Bins-USA Returns</a>
+        <a href="/it/blog/">Blog</a>
+        <a href="/accessibility.html">Accessibilità</a>
+        <a href="/it/support.html">Assistenza</a>
+        <a href="/it/contact.html">Contatti</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Termini</a>
+      </div>
+    </div>    <div class="footer-copy">© 2026 Bins-USA. Tutti i diritti riservati. Fatto con ❤️ a Kissimmee, Florida - USA, per i commercianti Shopify.</div>
+  </footer>
+  <script src="/katya.js" defer></script>
+</body>
+</html>

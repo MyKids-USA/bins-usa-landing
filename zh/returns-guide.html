@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<!-- Written by build-langs.mjs from /returns-guide.html. Edit that page, not this one. -->
+<html lang="zh" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <script>window.BINS_T = {"Bins-USA — Shopify Warehouse Bin Management":"Bins-USA — Shopify 仓库库位管理","Organize your Shopify warehouse with bins, scan products, generate pick lists, and track inventory — all in one app.":"用库位整理 Shopify 仓库，扫描商品，生成拣货单，跟踪库存，一个应用全搞定。","Sending…":"发送中…","✅ Thank you! We have your message and will reply to {email} within 24 hours.":"✅ 谢谢！我们已收到您的留言，会在 24 小时内回复至 {email}。","Could not send. Email us at sales@bins-usa.com.":"发送失败。请发邮件至 sales@bins-usa.com。","Tell us a little more — at least 10 characters.":"请再多写一点：至少 10 个字符。","Started: ":"开始时间：","Already tried: ":"已尝试：","Urgency: ":"紧急程度：","✅ \u003cstrong>Got it.\u003c/strong>\u003cbr/>We will reply to {email}. 🔴 Critical cases are handled first.":"✅ \u003cstrong>已收到。\u003c/strong>\u003cbr/>我们会回复至 {email}。🔴 严重问题优先处理。","Example: scanning a product into bin A-03 says \"not found\", but the product does exist in Shopify.":"例如：把商品扫进库位 A-03 时，应用显示“未找到”，但该商品在 Shopify 中确实存在。","Today, yesterday, after the last update…":"今天、昨天、上次更新后…","Reloaded the page, reinstalled…":"刷新了页面、重新安装了…","🎥 Talk to Katya":"🎥 与 Katya 通话","Connecting…":"连接中…","⏹ End call":"⏹ 结束通话","I couldn't reach your microphone — check the permission, or type below.":"无法使用您的麦克风，请检查权限，或在下方输入。","I couldn't start the video just now. Type your question and I'll answer anyway.":"暂时无法开启视频。请输入您的问题，我照样回答。","Katya is typing…":"Katya 正在输入…","I couldn't answer just now. Email us at sales@bins-usa.com.":"暂时无法回答。请发邮件至 sales@bins-usa.com。","Bins-USA assistant":"Bins-USA 助手","Type your question…":"输入您的问题…","Speak, or type here and Katya answers out loud…":"请直接说话，或在这里输入，Katya 会出声回答…","Chats are saved to help us answer you better.":"我们会保存对话，以便更好地为您服务。","Hi! 👋 I'm Katya. Ask me anything about Bins-USA — plans, features, or how to get started.":"您好！👋 我是 Katya。关于 Bins-USA 的方案、功能或如何开始，尽管问我。","Questions about Bins-USA? I am happy to help. 👋":"对 Bins-USA 有疑问吗？很乐意为您解答。👋","Language":"语言","A Shopify order page with the Bins-USA block, showing the line item and BIN 001":"显示 Bins-USA 模块的 Shopify 订单页面，可见商品和 BIN 001","Bins-USA Returns: returns and exchanges for Shopify with your own branded portal, prepaid return labels, refunds, store credit and exchanges.":"Bins-USA Returns：适用于 Shopify 的退货和换货应用，提供您专属的品牌退货门户、预付退货面单、退款、商店积分和换货。","How to set up Bins-USA Returns: install, add the theme blocks, connect return labels, set your policy and automation, and review returns.":"如何设置 Bins-USA Returns：安装应用、添加主题块、连接退货面单、设置政策和自动化，以及审核退货。","Questions and answers about Bins-USA Returns: return window, final sale, exchanges, store credit, currencies, labels, automation and privacy.":"关于 Bins-USA Returns 的问题与解答：退货期限、final sale、换货、商店积分、货币、面单、自动化和隐私。","What is new in Bins-USA Returns, newest first.":"Bins-USA Returns 的最新动态，按时间倒序排列。"};</script>
+  <script src="/lang.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>退货设置指南 — Bins-USA</title>
+  <!-- Have I Been Pwned domain ownership: proves bins-usa.com is ours so breach
+       notifications for this domain reach us. Removing it un-verifies the domain. -->
+  <meta name="hibp-verify" content="dweb_a3cx516stk4rloobrm09oz3s" />
+  <meta name="description" content="如何设置 Bins-USA Returns：安装应用、添加主题块、连接退货面单、设置政策和自动化，以及审核退货。" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="https://cdn.shopify.com/s/files/1/0598/3312/2968/files/favicon_3502c043-d157-46db-b9b0-b9425a5402d8.png?v=1777043751" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; color: #1e293b; background: #fff; }
+
+    /* NAV */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: #fff; border-bottom: 2px solid #e2e8f0; box-shadow: 0 2px 0 0 #EAB308; padding: 0 40px; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 800; color: #1e293b; }
+    .nav-logo span { color: #EAB308; }
+    .nav-links { display: flex; gap: 32px; }
+    .nav-links a { text-decoration: none; color: #64748b; font-size: 14px; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: #1e293b; }
+    .nav-cta { background: #2563eb; color: #fff; padding: 10px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background 0.2s; }
+    .nav-cta:hover { background: #1d4ed8; }
+
+    /* HERO */
+    .hero { padding: 140px 40px 80px; text-align: center; background: linear-gradient(180deg, #f8fafc 0%, #fff 100%); }
+    .hero-badge { display: inline-block; background: #fef9c3; color: #854d0e; padding: 6px 16px; border-radius: 999px; font-size: 13px; font-weight: 600; margin-bottom: 24px; border: 1px solid #fde047; }
+    .hero h1 { font-size: clamp(36px, 6vw, 64px); font-weight: 800; line-height: 1.1; margin-bottom: 24px; }
+    .hero h1 span { color: #2563eb; }
+    .hero p { font-size: 20px; color: #64748b; max-width: 600px; margin: 0 auto 40px; line-height: 1.6; }
+    .hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary { background: #2563eb; color: #fff; padding: 16px 32px; border-radius: 10px; font-size: 16px; font-weight: 700; text-decoration: none; transition: all 0.2s; display: flex; align-items: center; gap: 8px; }
+    .btn-primary:hover { background: #1d4ed8; transform: translateY(-1px); }
+    .btn-secondary { background: #fff; color: #1e293b; padding: 16px 32px; border-radius: 10px; font-size: 16px; font-weight: 600; text-decoration: none; border: 2px solid #e2e8f0; transition: all 0.2s; }
+    .btn-secondary:hover { border-color: #2563eb; color: #2563eb; }
+    .hero-stats { display: flex; gap: 48px; justify-content: center; margin-top: 64px; flex-wrap: wrap; }
+    .hero-stat { text-align: center; }
+    .hero-stat strong { display: block; font-size: 32px; font-weight: 800; color: #1e293b; }
+    .hero-stat span { font-size: 14px; color: #64748b; }
+
+    /* FEATURES */
+    .section { padding: 80px 40px; max-width: 1200px; margin: 0 auto; }
+    .section-label { text-align: center; font-size: 13px; font-weight: 600; color: #2563eb; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px; }
+    .section-title { text-align: center; font-size: clamp(28px, 4vw, 40px); font-weight: 800; margin-bottom: 16px; }
+    .section-subtitle { text-align: center; font-size: 18px; color: #64748b; max-width: 600px; margin: 0 auto 64px; }
+    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .video-wrap { position: relative; width: 100%; max-width: 900px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; box-shadow: 0 16px 48px rgba(15,23,42,0.16); border: 1px solid #e2e8f0; }
+    .video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .feature-card { background: #f8fafc; border-radius: 16px; padding: 32px; border: 1px solid #e2e8f0; transition: all 0.2s; }
+    .feature-card:hover { border-color: #2563eb; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(37,99,235,0.1); }
+    .feature-icon { font-size: 36px; margin-bottom: 16px; }
+    .feature-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .feature-card p { font-size: 14px; color: #64748b; line-height: 1.6; }
+    .feature-badge { display: inline-block; background: #faf5ff; color: #7c3aed; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; margin-top: 12px; border: 1px solid #e9d5ff; }
+    .feature-badge.plus { background: #f0fdfa; color: #0f766e; border-color: #99f6e4; }
+    .feature-badge.basic { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+
+    /* HOW IT WORKS */
+    .how-section { background: #f8fafc; padding: 80px 40px; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; max-width: 1200px; margin: 0 auto; }
+    .step { text-align: center; }
+    .step-number { width: 56px; height: 56px; background: #2563eb; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 800; margin: 0 auto 20px; }
+    .step h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .step p { font-size: 14px; color: #64748b; line-height: 1.6; }
+
+    /* PRICING */
+    /* Five plans on one row on a desktop. auto-fit with a 250px floor dropped WMS Cloud
+       to a second line, which read as an afterthought rather than the top of the range.
+       Fixed five columns, a wider container and tighter padding keep them level; the
+       media queries below step down to 3, then 2, then 1 as the screen narrows. */
+    .pricing-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; max-width: 1600px; margin: 0 auto; align-items: stretch; }
+    .pricing-card { border-radius: 16px; padding: 28px 22px; border: 2px solid #e2e8f0; position: relative; display: flex; flex-direction: column; }
+    @media (max-width: 1560px) { .pricing-grid { grid-template-columns: repeat(3, 1fr); max-width: 1100px; } }
+    @media (max-width: 1000px) { .pricing-grid { grid-template-columns: repeat(2, 1fr); max-width: 760px; } }
+    @media (max-width: 700px)  { .pricing-grid { grid-template-columns: 1fr; max-width: 420px; } }
+    .pricing-card.popular { border-color: #2563eb; background: #eff6ff; }
+    .pricing-card.plus { border-color: #0d9488; background: #f0fdfa; }
+    .pricing-card.pro { border-color: #9333ea; background: #faf5ff; }
+    .pricing-card.enterprise { border-color: #EAB308; background: #fefce8; }
+    .pricing-badge { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: #2563eb; color: #fff; padding: 4px 16px; border-radius: 999px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+    .pricing-badge.plus { background: #0d9488; }
+    .pricing-badge.pro { background: #9333ea; }
+    .pricing-badge.enterprise { background: #EAB308; color: #1e293b; }
+    .pricing-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
+    /* Fixed heights per zone so the feature lists all start on the same line. Without
+       them WMS Cloud (no price) and Free (no annual line) shift everything up. */
+    .price { font-size: 42px; font-weight: 800; margin: 16px 0 4px; min-height: 56px; }
+    .price span { font-size: 16px; font-weight: 500; color: #64748b; }
+    .price-note { font-size: 13px; color: #64748b; margin: -2px 0 14px; min-height: 18px; }
+    .pricing-desc { font-size: 13px; color: #64748b; margin-bottom: 20px; line-height: 1.45; min-height: 56px; }
+    .pricing-features { list-style: none; margin-bottom: 24px; flex: 1; }
+    .pricing-features li { font-size: 13px; padding: 5px 0; line-height: 1.4; border-bottom: 1px solid rgba(0,0,0,0.05); display: flex; align-items: center; gap: 8px; }
+    .pricing-features li:last-child { border-bottom: none; }
+    .btn-plan { display: block; text-align: center; padding: 14px; border-radius: 10px; font-size: 15px; font-weight: 700; text-decoration: none; transition: all 0.2s; margin-top: auto; }
+    .btn-plan.basic { background: #2563eb; color: #fff; }
+    .btn-plan.basic:hover { background: #1d4ed8; }
+    .btn-plan.pro { background: #9333ea; color: #fff; }
+    .btn-plan.pro:hover { background: #7c3aed; }
+    .btn-plan.enterprise { background: #EAB308; color: #1e293b; }
+    .btn-plan.enterprise:hover { background: #ca8a04; }
+
+    /* FAQ */
+    .faq-section { background: #f8fafc; padding: 80px 40px; }
+    .faq-grid { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+    .faq-item { background: #fff; border-radius: 12px; padding: 24px; border: 1px solid #e2e8f0; }
+    .faq-item h4 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .faq-item p { font-size: 14px; color: #64748b; line-height: 1.6; }
+
+    /* FOOTER */
+    footer { background: #1e293b; color: #fff; padding: 48px 40px; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; }
+    .footer-logo { font-size: 20px; font-weight: 800; }
+    .footer-logo span { color: #EAB308; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+    .footer-links a { color: #94a3b8; font-size: 14px; text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: #fff; }
+    .footer-copy { color: #64748b; font-size: 13px; width: 100%; text-align: center; margin-top: 24px; border-top: 1px solid #334155; padding-top: 24px; }
+
+    @media (max-width: 768px) {
+      nav { padding: 0 20px; }
+      .nav-links { display: none; }
+      .hero { padding: 100px 20px 60px; }
+      .section { padding: 60px 20px; }
+      .how-section, .faq-section { padding: 60px 20px; }
+      footer { padding: 40px 20px; }
+    }
+
+    /* ── Accessibility (WCAG 2.2 AA) ── */
+    .skip-link { position: absolute; left: -9999px; top: 0; z-index: 100000; background: #2563eb; color: #fff; padding: 10px 16px; border-radius: 0 0 8px 0; font: 700 14px/1 'Inter', system-ui, sans-serif; text-decoration: none; }
+    .skip-link:focus { left: 0; }
+    a:focus-visible, button:focus-visible, [tabindex]:focus-visible, iframe:focus-visible { outline: 3px solid #1e3a8a; outline-offset: 2px; border-radius: 4px; }
+    .a11y-contrast { filter: contrast(1.25); }
+    .a11y-links a { text-decoration: underline !important; }
+    .a11y-reduce *, .a11y-reduce *::before, .a11y-reduce *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+    #a11y-btn { position: fixed; left: 20px; bottom: 20px; z-index: 99990; width: 52px; height: 52px; border-radius: 50%; border: none; cursor: pointer; background: #1e3a8a; color: #fff; font-size: 26px; box-shadow: 0 10px 30px rgba(15,23,42,.35); }
+    #a11y-panel { position: fixed; left: 20px; bottom: 84px; z-index: 99991; width: 288px; max-width: calc(100vw - 40px); background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; box-shadow: 0 24px 60px rgba(0,0,0,.3); padding: 16px; color: #0f172a; font-size: 14px; }
+    #a11y-panel h2 { font-size: 16px; margin: 0 0 12px; }
+    .a11y-row { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 11px 13px; margin-bottom: 8px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; cursor: pointer; font-size: 14px; font-weight: 700; color: #1e293b; }
+    .a11y-row[aria-pressed=true] { border-color: #2563eb; background: #eff6ff; }
+    .a11y-size { flex: 1; padding: 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; font-size: 16px; font-weight: 800; cursor: pointer; }
+    .a11y-reset { width: 100%; margin-top: 6px; padding: 10px; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; font-weight: 700; color: #475569; cursor: pointer; }
+    .a11y-statement { max-width: 760px; margin: 0 auto; padding: 0 20px 40px; color: #64748b; font-size: 13.5px; line-height: 1.6; text-align: center; }
+    .a11y-statement h2 { color: #1e293b; font-size: 18px; margin-bottom: 8px; }
+    .a11y-statement a { color: #2563eb; }
+
+    /* RETURNS (Bins-USA Returns pages) */
+    .rt-subnav { margin-top: 64px; background: #fff; border-bottom: 1px solid #e2e8f0; padding: 12px 40px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; }
+    .rt-subnav a { color: #64748b; font-size: 14px; font-weight: 600; text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+    .rt-subnav a:hover { color: #1e293b; }
+    .rt-subnav a.on { color: #1e293b; border-bottom-color: #EAB308; }
+    .rt-hero { padding-top: 72px; }
+    .rt-note { font-size: 14px !important; color: #64748b; margin: 20px auto 0 !important; }
+    .rt-doc { max-width: 860px; margin: 0 auto; padding: 56px 40px 24px; }
+    .rt-doc > h1 { font-size: clamp(30px, 5vw, 44px); font-weight: 800; line-height: 1.15; margin-bottom: 14px; }
+    .rt-doc > p.lead { font-size: 18px; color: #64748b; line-height: 1.6; margin-bottom: 32px; }
+    .rt-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; margin-bottom: 20px; }
+    .rt-card h2 { font-size: 20px; font-weight: 800; margin-bottom: 10px; }
+    .rt-card p, .rt-card li { font-size: 15px; color: #475569; line-height: 1.65; }
+    .rt-card p + p, .rt-card p + ul, .rt-card p + ol, .rt-card ul + p, .rt-card ol + p { margin-top: 10px; }
+    .rt-card ul, .rt-card ol { padding-left: 1.3em; }
+    .rt-card li + li { margin-top: 6px; }
+    .rt-card a, .faq-item a, .rt-doc a { color: #2563eb; }
+    .rt-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .rt-link { display: block; text-decoration: none; color: inherit; background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; transition: all 0.2s; }
+    .rt-link:hover { border-color: #2563eb; box-shadow: 0 8px 24px rgba(37,99,235,0.1); }
+    .rt-link h3 { font-size: 17px; font-weight: 700; margin-bottom: 6px; color: #1e293b; }
+    .rt-link p { font-size: 14px; color: #64748b; line-height: 1.6; }
+    .rt-entry { border-left: 3px solid #EAB308; padding: 4px 0 4px 20px; margin-bottom: 32px; }
+    .rt-date { display: inline-block; background: #fef9c3; color: #854d0e; border: 1px solid #fde047; border-radius: 999px; padding: 3px 12px; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+    .rt-entry h2 { font-size: 19px; font-weight: 800; margin-bottom: 8px; }
+    .rt-entry li { font-size: 15px; color: #475569; line-height: 1.65; }
+    .rt-entry ul { padding-left: 1.3em; }
+    .rt-entry li + li { margin-top: 6px; }
+    .rt-help { text-align: center; padding: 8px 20px 64px; }
+    .rt-help p { color: #64748b; font-size: 15px; margin-bottom: 18px; line-height: 1.6; }
+    #returns-video { margin: 0 auto 0; }
+    @media (max-width: 768px) {
+      .rt-subnav { padding: 10px 16px; gap: 6px 16px; }
+      .rt-hero { padding-top: 48px; }
+      .rt-doc { padding: 40px 16px 16px; }
+      .rt-card { padding: 20px 18px; }
+    }
+  </style>
+<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-716NJK0VCG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-716NJK0VCG');
+  </script>
+  <!-- hreflang:start -->
+  <link rel="alternate" hreflang="en" href="https://bins-usa.com/returns-guide.html" />
+  <link rel="alternate" hreflang="es" href="https://bins-usa.com/es/returns-guide.html" />
+  <link rel="alternate" hreflang="fr" href="https://bins-usa.com/fr/returns-guide.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://bins-usa.com/pt-BR/returns-guide.html" />
+  <link rel="alternate" hreflang="de" href="https://bins-usa.com/de/returns-guide.html" />
+  <link rel="alternate" hreflang="it" href="https://bins-usa.com/it/returns-guide.html" />
+  <link rel="alternate" hreflang="nl" href="https://bins-usa.com/nl/returns-guide.html" />
+  <link rel="alternate" hreflang="ja" href="https://bins-usa.com/ja/returns-guide.html" />
+  <link rel="alternate" hreflang="ko" href="https://bins-usa.com/ko/returns-guide.html" />
+  <link rel="alternate" hreflang="zh" href="https://bins-usa.com/zh/returns-guide.html" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://bins-usa.com/zh-Hant/returns-guide.html" />
+  <link rel="alternate" hreflang="hi" href="https://bins-usa.com/hi/returns-guide.html" />
+  <link rel="alternate" hreflang="bn" href="https://bins-usa.com/bn/returns-guide.html" />
+  <link rel="alternate" hreflang="ur" href="https://bins-usa.com/ur/returns-guide.html" />
+  <link rel="alternate" hreflang="ar" href="https://bins-usa.com/ar/returns-guide.html" />
+  <link rel="alternate" hreflang="he" href="https://bins-usa.com/he/returns-guide.html" />
+  <link rel="alternate" hreflang="x-default" href="https://bins-usa.com/returns-guide.html" />
+<!-- hreflang:end -->
+  <link rel="canonical" href="https://bins-usa.com/zh/returns-guide.html" />
+</head><body>
+  <a class="skip-link" href="#maincontent">跳到正文</a>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo"><img src="https://cdn.shopify.com/s/files/1/0598/3312/2968/files/logo-bins-Usa.png?v=1777043752" alt="Bins-USA" style="height:56px;object-fit:contain;" /></div>
+    <div class="nav-links">
+      <a href="/zh/">首页</a>
+      <a href="/zh/demo.html">演示</a>
+      <a href="/zh/features.html">功能</a>
+      <a href="/zh/how-it-works.html">使用方法</a>
+      <a href="/zh/pricing.html">价格</a>
+      <a href="/zh/faq.html">常见问题</a>
+      <a href="/zh/blog/">博客</a>
+    </div>
+    <div style="display:flex;align-items:center;gap:12px">
+      <select id="langPick" aria-label="语言"
+              style="padding:6px 10px;border:1px solid #e2e8f0;border-radius:8px;background:#fff;cursor:pointer;font-size:13px;font-weight:700;color:#1e293b;max-width:170px"></select>
+    </div>
+  </nav>
+
+  <main id="maincontent" tabindex="-1">
+  <div class="rt-subnav" role="navigation">
+    <a href="/zh/returns.html">Bins-USA Returns</a>
+    <a href="/zh/returns-guide.html" class="on" aria-current="page">退货设置指南</a>
+    <a href="/zh/returns-faq.html">退货常见问题</a>
+    <a href="/zh/returns-changelog.html">退货更新日志</a>
+  </div>
+  <div class="rt-doc">
+    <div class="section-label" style="text-align:left">Bins-USA Returns</div>
+    <h1>设置 Bins-USA Returns</h1>
+    <p class="lead">从安装到第一笔退货，逐步指导。以下名称与您在应用和 Shopify 后台中看到的一致。</p>
+    <div class="rt-card">
+      <h2>1. 安装应用</h2>
+      <p>从 Shopify App Store 安装 Bins-USA Returns，并批准其请求的权限。应用会在您的 Shopify 后台中打开，并已预先填好您的商店名称和电子邮件。</p>
+      <p>应用会跟随您的 Shopify 后台语言，支持 16 种语言中的任意一种。如需选择其他语言，请前往“设置”→“语言”。</p>
+      <p>当新版本需要更多权限时，会显示一条横幅：“Bins-USA Returns 需要新的权限”。点击“更新权限”即可，只需一键。</p>
+    </div>
+    <div class="rt-card">
+      <h2>2. 一键设置您的商店</h2>
+      <p>打开“链接工具包”→“设置您的商店”。每一行都有一个按钮，可替您完成相应操作：</p>
+      <ul>
+        <li><b>商店菜单中的链接</b>：在您的页脚菜单中添加“退换货”和“追踪订单”。</li>
+        <li><b>“退换货”页面</b>：在您的商店中创建一个页面，包含退货按钮和“追踪您的订单”链接。</li>
+        <li><b>主题中的按钮</b>：打开主题编辑器，块已添加好。点击“保存”即可。</li>
+        <li><b>WMS Cloud 已连接</b>：可选，用于真实库位库存、RMA 和预付面单。</li>
+      </ul>
+      <p>每完成一步都会显示绿色对勾。点击“↻ 重新检查”可再次检查。左侧菜单中的“设置指南”列出了从设置政策到亲自试做一次退货的每个步骤。</p>
+    </div>
+    <div class="rt-card">
+      <h2>3. 手动添加主题块</h2>
+      <p>Bins-USA Returns 会在您的主题中添加两个块：“退货和换货”，用于打开您的退货门户；以及“订单追踪按钮”，用于打开您的物流追踪页面。它们适用于所有 Online Store 2.0 主题，且不会更改任何主题代码。</p>
+      <ol>
+        <li>在 Shopify 后台中，前往“在线商店”→“模板”，然后在您当前发布的模板上点击“自定义”。</li>
+        <li>打开您想放置按钮的页面，例如首页或退货页面。</li>
+        <li>在某个分区内点击“添加块”，或点击“添加分区”，然后打开“应用”选项卡。</li>
+        <li>选择“退货和换货”或“订单追踪按钮”。</li>
+        <li>如有需要，可在块设置中更改标题、按钮文字、颜色和对齐方式。</li>
+        <li>点击“保存”。</li>
+      </ol>
+      <p>如需移除按钮，请在主题编辑器中选中该块，点击“移除块”，然后点击“保存”。卸载应用后，这些块也会从您的主题中移除。</p>
+    </div>
+    <div class="rt-card">
+      <h2>4. 选择退货面单的生成方式</h2>
+      <p>在“设置”中，使用以下方式之一：</p>
+      <ul>
+        <li><b>Shippo 或 EasyPost</b>：在“退货面单”下，点击“连接 Shippo”（在 Shippo 中批准后会直接返回），或点击“使用 EasyPost”并粘贴您的 API 密钥。您批准申请时，应用会购买最便宜的预付退货面单，并通过电子邮件发送给客户。运费从您的承运商账户中扣除。</li>
+        <li><b>WMS Cloud</b>：在“WMS Cloud”下，点击“连接 WMS Cloud”。批准申请后，会在 WMS Cloud 中创建相应的 RMA 并购买预付面单，换货则使用您的真实库位库存。包含在 Growth 和 Pro 套餐中。</li>
+        <li><b>Shopify Shipping</b>：如果两者都未连接，您可以在 Shopify 中购买面单。当退货需要面单时，应用会给您发送一封电子邮件，附有前往该订单的按钮，面单会自动同步回应用。Shopify Shipping 适用于美国、加拿大和少数其他国家/地区。</li>
+      </ul>
+      <p>系统会优先使用 WMS Cloud，其次是 Shippo 或 EasyPost。未使用的 Shippo 或 EasyPost 面单会在第 20 天提醒客户后，于第 25 天退款；已取消申请的面单会立即退款。</p>
+      <p>您也可以让客户自行寄回：门户会显示“我想自己寄回”选项及您的退货地址，并要求客户提供物流单号。</p>
+    </div>
+    <div class="rt-card">
+      <h2>5. 设置退货政策和品牌</h2>
+      <p>在“设置”→“退货政策”中，您可以决定客户可以退回什么以及需要承担哪些费用。门户会执行这些规则。默认设置如下：</p>
+      <ul>
+        <li>退货期限：30 天，如果 Shopify 知道送达日期，则从送达日起算，否则从发货日起算。</li>
+        <li>重新入库费：15%，仅在原因为“改变主意”时收取。原因由您选择。</li>
+        <li>商品损坏须在送达后 72 小时内附照片报告。</li>
+        <li>带有 final-sale 标签的商品不可退货。您可以在“排除项”中添加自己的标签、订单标签和销售渠道；Amazon、eBay、Walmart、Etsy 或 TikTok Shop 等平台的订单均被排除。</li>
+        <li>选项：免费退货面单、仅限美国、退款、尺码/颜色换货、商店积分和自动批准。商店积分默认关闭，需要您手动开启；您可以添加奖励，默认每位客户每 12 个月最多一次，上限为 $25。</li>
+      </ul>
+      <p>在“设置”→“门户与品牌”中，添加您的标志、按钮颜色、商店名称和客服电子邮件，并选择您的门户链接。更改将应用于新的申请。</p>
+    </div>
+    <div class="rt-card">
+      <h2>6. 自动化</h2>
+      <p>“设置”→“自动化”可为您省去许多点击操作。它从不适用于频繁退货客户。</p>
+      <ul>
+        <li><b>允许客户保留价值不超过此金额的商品（$）</b>：当您批准的退款或商店积分不超过此金额时，客户可保留商品：无需面单，也无运费。您可以选择适用的原因。设为 0 即可关闭。</li>
+        <li><b>自动付款</b>：在承运商扫描退货面单时，或在退货送达时。系统会按客户的选择办理退款、商店积分或换货订单。客户保留的商品在获批时即付款。</li>
+        <li><b>频繁退货客户</b>（在“退货政策”中）：默认情况下，客户在最近 180 天内的申请达到 3 次时会被标记。对于他们的新申请，您可以选择：仅在收件箱中标记、始终等待您审核，或不接受他们的在线退货。</li>
+      </ul>
+      <p>使用 Shippo 或 EasyPost 测试密钥购买的面单不会被追踪，因此不会触发自动付款。</p>
+    </div>
+    <div class="rt-card">
+      <h2>7. 在收件箱中审核退货</h2>
+      <p>新的申请会显示在收件箱中，最新的排在最前。点击即可打开。</p>
+      <ol>
+        <li>点击<b>批准</b>或<b>拒绝</b>。给客户的备注是可选的，但拒绝时必须填写。</li>
+        <li>如果已连接面单服务，批准时会自动购买面单并通过电子邮件发送。如果使用 Shopify Shipping，请点击“在 Shopify 中创建面单”。</li>
+        <li>追踪包裹：承运商扫描面单后，申请会变为“运输中”。</li>
+        <li>包裹到达后，点击<b>标记为已收货</b>。使用 WMS Cloud 或 Bins-USA Lite 时，商品会重新入库。</li>
+        <li>然后根据客户的选择，点击<b>在 Shopify 中退款</b>、<b>发放商店积分</b>或<b>创建换货订单</b>。如果开启了自动付款，这一步会自动完成。</li>
+      </ol>
+      <p>按状态筛选列表：待审核、需要面单、已批准、面单已就绪、运输中、已收货、已退款、商店积分、已换货等。</p>
+    </div>
+    <div class="rt-card">
+      <h2>8. 屏蔽客户</h2>
+      <p>打开该客户的任一申请并点击“屏蔽此客户”，或在“设置”→“退货政策”→“已屏蔽的客户”下添加其电子邮件。被屏蔽的客户仍可查看自己的订单和物流追踪，但无法在线发起退货，其未完成的申请保持不变。点击“取消屏蔽此客户”即可撤销。</p>
+    </div>
+    <div class="rt-card">
+      <h2>9. 电子邮件通知</h2>
+      <p>在“设置”→“电子邮件通知”中，选择您商店中由谁接收退货通知，以及使用哪种语言：</p>
+      <ul>
+        <li><b>通知发送至</b>：最多 3 个电子邮件地址，以逗号分隔。留空则发送至您的客服电子邮件。</li>
+        <li><b>通知语言</b>：16 种语言中的任意一种。</li>
+        <li><b>每有新的退货都发邮件给我</b>：包含商品、原因、客户的诉求以及前往该退货的按钮。</li>
+        <li><b>退货需要面单时给我发邮件</b>：适用于 Shopify Shipping 面单，并会在您设定的小时数后提醒一次。</li>
+      </ul>
+      <p>在“发货邮件”下，您可以开启发送给客户的电子邮件：已发货、派送中、已送达和投递问题，并带有您的标志和品牌色。开启“已发货”后，请关闭 Shopify 自带的“发货确认”通知，这样客户只会收到一封邮件。</p>
+    </div>
+    <div class="rt-card">
+      <h2>10. 链接工具包</h2>
+      <p>“链接工具包”包含客户找到您的门户所需的一切：</p>
+      <ul>
+        <li>您的门户链接和物流追踪链接，附“复制”和“打开”按钮。</li>
+        <li>您门户的二维码，可点击“下载二维码”。</li>
+        <li>适用于 Shopify“订单确认”邮件的文本（一个已填好订单号的“发起退货或换货”链接）、“发货确认”邮件的文本（一个“追踪您的订单”链接），以及装箱单的文本（您的门户链接和二维码）。Shopify 不允许应用编辑这些内容：请点击“复制文本”，然后点击“在 Shopify 中打开”并粘贴。</li>
+        <li>适用于其他任何页面的按钮 HTML。</li>
+      </ul>
+    </div>
+    <p>更多解答请参阅 <a href="/zh/returns-faq.html">Bins-USA Returns 常见问题</a>。</p>
+  </div>
+  <section class="rt-help">
+    <p>有疑问？请发送邮件至 <a href="mailto:sales@bins-usa.com">sales@bins-usa.com</a> 或使用联系表单。我们会在周一至周五 24 小时内回复。</p>
+    <a href="/zh/contact.html" class="btn-plan basic" style="display:inline-block;padding:14px 28px;max-width:340px">联系我们</a>
+  </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo"><img src="https://cdn.shopify.com/s/files/1/0598/3312/2968/files/logo-bins-Usa.png?v=1777043752" alt="Bins-USA" style="height:44px;object-fit:contain;background:#fff;padding:8px 14px;border-radius:10px;display:block;" /></div>
+      <div class="footer-links">
+        <a href="/zh/features.html">功能</a>
+        <a href="/zh/pricing.html">价格</a>
+        <a href="/zh/faq.html">常见问题</a>
+        <a href="/zh/returns.html">Bins-USA Returns</a>
+        <a href="/zh/blog/">博客</a>
+        <a href="/accessibility.html">无障碍</a>
+        <a href="/zh/support.html">支持</a>
+        <a href="/zh/contact.html">联系我们</a>
+        <a href="/privacy.html">隐私</a>
+        <a href="/terms.html">条款</a>
+      </div>
+    </div>    <div class="footer-copy">© 2026 Bins-USA. 保留所有权利。用 ❤️ 在美国佛罗里达州基西米为 Shopify 商家打造。</div>
+  </footer>
+  <script src="/katya.js" defer></script>
+</body>
+</html>
