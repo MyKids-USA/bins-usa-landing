@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <script src="/lang.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Returns setup guide — Bins-USA</title>
+  <!-- Have I Been Pwned domain ownership: proves bins-usa.com is ours so breach
+       notifications for this domain reach us. Removing it un-verifies the domain. -->
+  <meta name="hibp-verify" content="dweb_a3cx516stk4rloobrm09oz3s" />
+  <meta name="description" content="How to set up Bins-USA Returns: install, add the theme blocks, connect return labels, set your policy and automation, and review returns." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="https://cdn.shopify.com/s/files/1/0598/3312/2968/files/favicon_3502c043-d157-46db-b9b0-b9425a5402d8.png?v=1777043751" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; color: #1e293b; background: #fff; }
+
+    /* NAV */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: #fff; border-bottom: 2px solid #e2e8f0; box-shadow: 0 2px 0 0 #EAB308; padding: 0 40px; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 800; color: #1e293b; }
+    .nav-logo span { color: #EAB308; }
+    .nav-links { display: flex; gap: 32px; }
+    .nav-links a { text-decoration: none; color: #64748b; font-size: 14px; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: #1e293b; }
+    .nav-cta { background: #2563eb; color: #fff; padding: 10px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background 0.2s; }
+    .nav-cta:hover { background: #1d4ed8; }
+
+    /* HERO */
+    .hero { padding: 140px 40px 80px; text-align: center; background: linear-gradient(180deg, #f8fafc 0%, #fff 100%); }
+    .hero-badge { display: inline-block; background: #fef9c3; color: #854d0e; padding: 6px 16px; border-radius: 999px; font-size: 13px; font-weight: 600; margin-bottom: 24px; border: 1px solid #fde047; }
+    .hero h1 { font-size: clamp(36px, 6vw, 64px); font-weight: 800; line-height: 1.1; margin-bottom: 24px; }
+    .hero h1 span { color: #2563eb; }
+    .hero p { font-size: 20px; color: #64748b; max-width: 600px; margin: 0 auto 40px; line-height: 1.6; }
+    .hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary { background: #2563eb; color: #fff; padding: 16px 32px; border-radius: 10px; font-size: 16px; font-weight: 700; text-decoration: none; transition: all 0.2s; display: flex; align-items: center; gap: 8px; }
+    .btn-primary:hover { background: #1d4ed8; transform: translateY(-1px); }
+    .btn-secondary { background: #fff; color: #1e293b; padding: 16px 32px; border-radius: 10px; font-size: 16px; font-weight: 600; text-decoration: none; border: 2px solid #e2e8f0; transition: all 0.2s; }
+    .btn-secondary:hover { border-color: #2563eb; color: #2563eb; }
+    .hero-stats { display: flex; gap: 48px; justify-content: center; margin-top: 64px; flex-wrap: wrap; }
+    .hero-stat { text-align: center; }
+    .hero-stat strong { display: block; font-size: 32px; font-weight: 800; color: #1e293b; }
+    .hero-stat span { font-size: 14px; color: #64748b; }
+
+    /* FEATURES */
+    .section { padding: 80px 40px; max-width: 1200px; margin: 0 auto; }
+    .section-label { text-align: center; font-size: 13px; font-weight: 600; color: #2563eb; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px; }
+    .section-title { text-align: center; font-size: clamp(28px, 4vw, 40px); font-weight: 800; margin-bottom: 16px; }
+    .section-subtitle { text-align: center; font-size: 18px; color: #64748b; max-width: 600px; margin: 0 auto 64px; }
+    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .video-wrap { position: relative; width: 100%; max-width: 900px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; box-shadow: 0 16px 48px rgba(15,23,42,0.16); border: 1px solid #e2e8f0; }
+    .video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .feature-card { background: #f8fafc; border-radius: 16px; padding: 32px; border: 1px solid #e2e8f0; transition: all 0.2s; }
+    .feature-card:hover { border-color: #2563eb; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(37,99,235,0.1); }
+    .feature-icon { font-size: 36px; margin-bottom: 16px; }
+    .feature-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .feature-card p { font-size: 14px; color: #64748b; line-height: 1.6; }
+    .feature-badge { display: inline-block; background: #faf5ff; color: #7c3aed; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; margin-top: 12px; border: 1px solid #e9d5ff; }
+    .feature-badge.plus { background: #f0fdfa; color: #0f766e; border-color: #99f6e4; }
+    .feature-badge.basic { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+
+    /* HOW IT WORKS */
+    .how-section { background: #f8fafc; padding: 80px 40px; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; max-width: 1200px; margin: 0 auto; }
+    .step { text-align: center; }
+    .step-number { width: 56px; height: 56px; background: #2563eb; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 800; margin: 0 auto 20px; }
+    .step h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .step p { font-size: 14px; color: #64748b; line-height: 1.6; }
+
+    /* PRICING */
+    /* Five plans on one row on a desktop. auto-fit with a 250px floor dropped WMS Cloud
+       to a second line, which read as an afterthought rather than the top of the range.
+       Fixed five columns, a wider container and tighter padding keep them level; the
+       media queries below step down to 3, then 2, then 1 as the screen narrows. */
+    .pricing-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; max-width: 1600px; margin: 0 auto; align-items: stretch; }
+    .pricing-card { border-radius: 16px; padding: 28px 22px; border: 2px solid #e2e8f0; position: relative; display: flex; flex-direction: column; }
+    @media (max-width: 1560px) { .pricing-grid { grid-template-columns: repeat(3, 1fr); max-width: 1100px; } }
+    @media (max-width: 1000px) { .pricing-grid { grid-template-columns: repeat(2, 1fr); max-width: 760px; } }
+    @media (max-width: 700px)  { .pricing-grid { grid-template-columns: 1fr; max-width: 420px; } }
+    .pricing-card.popular { border-color: #2563eb; background: #eff6ff; }
+    .pricing-card.plus { border-color: #0d9488; background: #f0fdfa; }
+    .pricing-card.pro { border-color: #9333ea; background: #faf5ff; }
+    .pricing-card.enterprise { border-color: #EAB308; background: #fefce8; }
+    .pricing-badge { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: #2563eb; color: #fff; padding: 4px 16px; border-radius: 999px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+    .pricing-badge.plus { background: #0d9488; }
+    .pricing-badge.pro { background: #9333ea; }
+    .pricing-badge.enterprise { background: #EAB308; color: #1e293b; }
+    .pricing-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
+    /* Fixed heights per zone so the feature lists all start on the same line. Without
+       them WMS Cloud (no price) and Free (no annual line) shift everything up. */
+    .price { font-size: 42px; font-weight: 800; margin: 16px 0 4px; min-height: 56px; }
+    .price span { font-size: 16px; font-weight: 500; color: #64748b; }
+    .price-note { font-size: 13px; color: #64748b; margin: -2px 0 14px; min-height: 18px; }
+    .pricing-desc { font-size: 13px; color: #64748b; margin-bottom: 20px; line-height: 1.45; min-height: 56px; }
+    .pricing-features { list-style: none; margin-bottom: 24px; flex: 1; }
+    .pricing-features li { font-size: 13px; padding: 5px 0; line-height: 1.4; border-bottom: 1px solid rgba(0,0,0,0.05); display: flex; align-items: center; gap: 8px; }
+    .pricing-features li:last-child { border-bottom: none; }
+    .btn-plan { display: block; text-align: center; padding: 14px; border-radius: 10px; font-size: 15px; font-weight: 700; text-decoration: none; transition: all 0.2s; margin-top: auto; }
+    .btn-plan.basic { background: #2563eb; color: #fff; }
+    .btn-plan.basic:hover { background: #1d4ed8; }
+    .btn-plan.pro { background: #9333ea; color: #fff; }
+    .btn-plan.pro:hover { background: #7c3aed; }
+    .btn-plan.enterprise { background: #EAB308; color: #1e293b; }
+    .btn-plan.enterprise:hover { background: #ca8a04; }
+
+    /* FAQ */
+    .faq-section { background: #f8fafc; padding: 80px 40px; }
+    .faq-grid { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+    .faq-item { background: #fff; border-radius: 12px; padding: 24px; border: 1px solid #e2e8f0; }
+    .faq-item h4 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .faq-item p { font-size: 14px; color: #64748b; line-height: 1.6; }
+
+    /* FOOTER */
+    footer { background: #1e293b; color: #fff; padding: 48px 40px; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; }
+    .footer-logo { font-size: 20px; font-weight: 800; }
+    .footer-logo span { color: #EAB308; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+    .footer-links a { color: #94a3b8; font-size: 14px; text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: #fff; }
+    .footer-copy { color: #64748b; font-size: 13px; width: 100%; text-align: center; margin-top: 24px; border-top: 1px solid #334155; padding-top: 24px; }
+
+    @media (max-width: 768px) {
+      nav { padding: 0 20px; }
+      .nav-links { display: none; }
+      .hero { padding: 100px 20px 60px; }
+      .section { padding: 60px 20px; }
+      .how-section, .faq-section { padding: 60px 20px; }
+      footer { padding: 40px 20px; }
+    }
+
+    /* ── Accessibility (WCAG 2.2 AA) ── */
+    .skip-link { position: absolute; left: -9999px; top: 0; z-index: 100000; background: #2563eb; color: #fff; padding: 10px 16px; border-radius: 0 0 8px 0; font: 700 14px/1 'Inter', system-ui, sans-serif; text-decoration: none; }
+    .skip-link:focus { left: 0; }
+    a:focus-visible, button:focus-visible, [tabindex]:focus-visible, iframe:focus-visible { outline: 3px solid #1e3a8a; outline-offset: 2px; border-radius: 4px; }
+    .a11y-contrast { filter: contrast(1.25); }
+    .a11y-links a { text-decoration: underline !important; }
+    .a11y-reduce *, .a11y-reduce *::before, .a11y-reduce *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+    #a11y-btn { position: fixed; left: 20px; bottom: 20px; z-index: 99990; width: 52px; height: 52px; border-radius: 50%; border: none; cursor: pointer; background: #1e3a8a; color: #fff; font-size: 26px; box-shadow: 0 10px 30px rgba(15,23,42,.35); }
+    #a11y-panel { position: fixed; left: 20px; bottom: 84px; z-index: 99991; width: 288px; max-width: calc(100vw - 40px); background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; box-shadow: 0 24px 60px rgba(0,0,0,.3); padding: 16px; color: #0f172a; font-size: 14px; }
+    #a11y-panel h2 { font-size: 16px; margin: 0 0 12px; }
+    .a11y-row { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 11px 13px; margin-bottom: 8px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; cursor: pointer; font-size: 14px; font-weight: 700; color: #1e293b; }
+    .a11y-row[aria-pressed=true] { border-color: #2563eb; background: #eff6ff; }
+    .a11y-size { flex: 1; padding: 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; font-size: 16px; font-weight: 800; cursor: pointer; }
+    .a11y-reset { width: 100%; margin-top: 6px; padding: 10px; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; font-weight: 700; color: #475569; cursor: pointer; }
+    .a11y-statement { max-width: 760px; margin: 0 auto; padding: 0 20px 40px; color: #64748b; font-size: 13.5px; line-height: 1.6; text-align: center; }
+    .a11y-statement h2 { color: #1e293b; font-size: 18px; margin-bottom: 8px; }
+    .a11y-statement a { color: #2563eb; }
+
+    /* RETURNS (Bins-USA Returns pages) */
+    .rt-subnav { margin-top: 64px; background: #fff; border-bottom: 1px solid #e2e8f0; padding: 12px 40px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; }
+    .rt-subnav a { color: #64748b; font-size: 14px; font-weight: 600; text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+    .rt-subnav a:hover { color: #1e293b; }
+    .rt-subnav a.on { color: #1e293b; border-bottom-color: #EAB308; }
+    .rt-hero { padding-top: 72px; }
+    .rt-note { font-size: 14px !important; color: #64748b; margin: 20px auto 0 !important; }
+    .rt-doc { max-width: 860px; margin: 0 auto; padding: 56px 40px 24px; }
+    .rt-doc > h1 { font-size: clamp(30px, 5vw, 44px); font-weight: 800; line-height: 1.15; margin-bottom: 14px; }
+    .rt-doc > p.lead { font-size: 18px; color: #64748b; line-height: 1.6; margin-bottom: 32px; }
+    .rt-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; margin-bottom: 20px; }
+    .rt-card h2 { font-size: 20px; font-weight: 800; margin-bottom: 10px; }
+    .rt-card p, .rt-card li { font-size: 15px; color: #475569; line-height: 1.65; }
+    .rt-card p + p, .rt-card p + ul, .rt-card p + ol, .rt-card ul + p, .rt-card ol + p { margin-top: 10px; }
+    .rt-card ul, .rt-card ol { padding-left: 1.3em; }
+    .rt-card li + li { margin-top: 6px; }
+    .rt-card a, .faq-item a, .rt-doc a { color: #2563eb; }
+    .rt-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .rt-link { display: block; text-decoration: none; color: inherit; background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; transition: all 0.2s; }
+    .rt-link:hover { border-color: #2563eb; box-shadow: 0 8px 24px rgba(37,99,235,0.1); }
+    .rt-link h3 { font-size: 17px; font-weight: 700; margin-bottom: 6px; color: #1e293b; }
+    .rt-link p { font-size: 14px; color: #64748b; line-height: 1.6; }
+    .rt-entry { border-left: 3px solid #EAB308; padding: 4px 0 4px 20px; margin-bottom: 32px; }
+    .rt-date { display: inline-block; background: #fef9c3; color: #854d0e; border: 1px solid #fde047; border-radius: 999px; padding: 3px 12px; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+    .rt-entry h2 { font-size: 19px; font-weight: 800; margin-bottom: 8px; }
+    .rt-entry li { font-size: 15px; color: #475569; line-height: 1.65; }
+    .rt-entry ul { padding-left: 1.3em; }
+    .rt-entry li + li { margin-top: 6px; }
+    .rt-help { text-align: center; padding: 8px 20px 64px; }
+    .rt-help p { color: #64748b; font-size: 15px; margin-bottom: 18px; line-height: 1.6; }
+    #returns-video { margin: 0 auto 0; }
+    @media (max-width: 768px) {
+      .rt-subnav { padding: 10px 16px; gap: 6px 16px; }
+      .rt-hero { padding-top: 48px; }
+      .rt-doc { padding: 40px 16px 16px; }
+      .rt-card { padding: 20px 18px; }
+    }
+  </style>
+<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-716NJK0VCG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-716NJK0VCG');
+  </script>
+  <!-- hreflang:start -->
+  <link rel="alternate" hreflang="en" href="https://bins-usa.com/returns-guide.html" />
+  <link rel="alternate" hreflang="es" href="https://bins-usa.com/es/returns-guide.html" />
+  <link rel="alternate" hreflang="fr" href="https://bins-usa.com/fr/returns-guide.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://bins-usa.com/pt-BR/returns-guide.html" />
+  <link rel="alternate" hreflang="de" href="https://bins-usa.com/de/returns-guide.html" />
+  <link rel="alternate" hreflang="it" href="https://bins-usa.com/it/returns-guide.html" />
+  <link rel="alternate" hreflang="nl" href="https://bins-usa.com/nl/returns-guide.html" />
+  <link rel="alternate" hreflang="ja" href="https://bins-usa.com/ja/returns-guide.html" />
+  <link rel="alternate" hreflang="ko" href="https://bins-usa.com/ko/returns-guide.html" />
+  <link rel="alternate" hreflang="zh" href="https://bins-usa.com/zh/returns-guide.html" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://bins-usa.com/zh-Hant/returns-guide.html" />
+  <link rel="alternate" hreflang="hi" href="https://bins-usa.com/hi/returns-guide.html" />
+  <link rel="alternate" hreflang="bn" href="https://bins-usa.com/bn/returns-guide.html" />
+  <link rel="alternate" hreflang="ur" href="https://bins-usa.com/ur/returns-guide.html" />
+  <link rel="alternate" hreflang="ar" href="https://bins-usa.com/ar/returns-guide.html" />
+  <link rel="alternate" hreflang="he" href="https://bins-usa.com/he/returns-guide.html" />
+  <link rel="alternate" hreflang="x-default" href="https://bins-usa.com/returns-guide.html" />
+<!-- hreflang:end -->
+  <link rel="canonical" href="https://bins-usa.com/returns-guide.html" />
+</head><body>
+  <a class="skip-link" href="#maincontent" data-es="Ir al contenido">Skip to content</a>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo"><img src="https://cdn.shopify.com/s/files/1/0598/3312/2968/files/logo-bins-Usa.png?v=1777043752" alt="Bins-USA" style="height:56px;object-fit:contain;" /></div>
+    <div class="nav-links">
+      <a href="/" data-es="Inicio">Home</a>
+      <a href="/demo.html" data-es="Demo">Demo</a>
+      <a href="/features.html" data-es="Funciones">Features</a>
+      <a href="/how-it-works.html" data-es="Cómo funciona">How it works</a>
+      <a href="/pricing.html" data-es="Precios">Pricing</a>
+      <a href="/faq.html" data-es="Preguntas">FAQ</a>
+      <a href="/blog/" data-es="Blog">Blog</a>
+    </div>
+    <div style="display:flex;align-items:center;gap:12px">
+      <select id="langPick" aria-label="Language"
+              style="padding:6px 10px;border:1px solid #e2e8f0;border-radius:8px;background:#fff;cursor:pointer;font-size:13px;font-weight:700;color:#1e293b;max-width:170px"></select>
+    </div>
+  </nav>
+
+  <main id="maincontent" tabindex="-1">
+  <div class="rt-subnav" role="navigation">
+    <a href="/returns.html" data-es="Bins-USA Returns">Bins-USA Returns</a>
+    <a href="/returns-guide.html" class="on" aria-current="page" data-es="Guía de configuración de Returns">Returns setup guide</a>
+    <a href="/returns-faq.html" data-es="Preguntas sobre Returns">Returns FAQ</a>
+    <a href="/returns-changelog.html" data-es="Novedades de Returns">Returns changelog</a>
+  </div>
+  <div class="rt-doc">
+    <div class="section-label" style="text-align:left" data-es="Bins-USA Returns">Bins-USA Returns</div>
+    <h1 data-es="Configure Bins-USA Returns">Set up Bins-USA Returns</h1>
+    <p class="lead" data-es="De la instalación a su primera devolución, paso a paso. Los nombres de abajo son los que ve en la app y en su admin de Shopify.">From install to your first return, step by step. The names below are the ones you see in the app and in your Shopify admin.</p>
+    <div class="rt-card">
+      <h2 data-es="1. Instale la app">1. Install the app</h2>
+      <p data-es="Instale Bins-USA Returns desde la Shopify App Store y apruebe los permisos que pide. La app se abre dentro de su admin de Shopify, con el nombre y el correo de su tienda ya puestos.">Install Bins-USA Returns from the Shopify App Store and approve the permissions it asks for. The app opens inside your Shopify admin, with your store name and e-mail already filled in.</p>
+      <p data-es="La app usa el idioma de su admin de Shopify, entre 16 idiomas. Para elegir otro, vaya a Configuración → Idioma.">The app follows your Shopify admin language, in any of 16 languages. To choose another one, go to Settings → Language.</p>
+      <p data-es="Cuando una versión nueva necesita más permisos, un aviso dice «Bins-USA Returns necesita nuevos permisos». Pulse Actualizar permisos: es un solo clic.">When a new version needs more permissions, a banner says “Bins-USA Returns needs new permissions”. Press Update permissions: it takes one click.</p>
+    </div>
+    <div class="rt-card">
+      <h2 data-es="2. Prepare su tienda con un clic">2. Set up your store in one click</h2>
+      <p data-es="Abra Kit de enlaces → Configure su tienda. Cada línea tiene un botón que hace el trabajo por usted:">Open Link kit → Set up your store. Each line has a button that does the work for you:</p>
+      <ul>
+        <li data-es="&lt;b&gt;Enlaces en el menú de su tienda&lt;/b&gt;: agrega «Devoluciones y cambios» y «Rastrear pedido» al menú del pie de página."><b>Links in your store menu</b>: adds “Returns &amp; Exchanges” and “Track order” to your footer menu.</li>
+        <li data-es="&lt;b&gt;Una página de Devoluciones y cambios&lt;/b&gt;: crea una página en su tienda con su botón de devoluciones y un enlace «Rastrear su pedido»."><b>A Returns &amp; Exchanges page</b>: creates a page on your store with your returns button and a “Track your order” link.</li>
+        <li data-es="&lt;b&gt;Botones en su tema&lt;/b&gt;: abre el editor de temas con el bloque ya agregado. Pulse Guardar."><b>Buttons in your theme</b>: opens the theme editor with the block already added. Press Save.</li>
+        <li data-es="&lt;b&gt;WMS Cloud conectado&lt;/b&gt;: opcional, para el stock real por bin, las RMA y las etiquetas prepagadas."><b>WMS Cloud connected</b>: optional, for real bin stock, RMAs and prepaid labels.</li>
+      </ul>
+      <p data-es="Cada paso recibe una marca verde cuando está hecho. Pulse ↻ Volver a comprobar para revisar otra vez. La Guía de configuración del menú de la izquierda reúne todos los pasos, desde su política hasta probar una devolución usted mismo.">Each step gets a green check once it is done. Press ↻ Check again to look again. The Setup guide in the left menu lists every step, from your policy to trying a return yourself.</p>
+    </div>
+    <div class="rt-card">
+      <h2 data-es="3. Agregue los bloques del tema a mano">3. Add the theme blocks by hand</h2>
+      <p data-es="Bins-USA Returns agrega dos bloques a su tema: «Devoluciones y cambios», que abre su portal de devoluciones, y «Botón de seguimiento», que abre su página de seguimiento. Funcionan con cualquier tema Online Store 2.0 y no cambian el código del tema.">Bins-USA Returns adds two blocks to your theme: “Returns &amp; Exchanges”, which opens your returns portal, and “Track order button”, which opens your tracking page. They work with every Online Store 2.0 theme and change no theme code.</p>
+      <ol>
+        <li data-es="En su admin de Shopify, vaya a Tienda online → Temas y pulse Personalizar en su tema publicado.">In your Shopify admin, go to Online Store → Themes and press Customize on your live theme.</li>
+        <li data-es="Abra la página donde quiere el botón, por ejemplo la página de inicio o su página de devoluciones.">Open the page where you want the button, for example the home page or your Returns page.</li>
+        <li data-es="Pulse Agregar bloque dentro de una sección, o Agregar sección, y abra la pestaña Aplicaciones.">Press Add block inside a section, or Add section, and open the Apps tab.</li>
+        <li data-es="Elija «Devoluciones y cambios» o «Botón de seguimiento».">Choose “Returns &amp; Exchanges” or “Track order button”.</li>
+        <li data-es="Si lo desea, cambie el título, el texto del botón, los colores y la alineación en la configuración del bloque.">If you like, change the heading, the button text, the colours and the alignment in the block settings.</li>
+        <li data-es="Pulse Guardar.">Press Save.</li>
+      </ol>
+      <p data-es="Para quitar un botón, seleccione el bloque en el editor de temas, pulse Eliminar bloque y luego Guardar. Al desinstalar la app, los bloques desaparecen de su tema.">To remove a button, select the block in the theme editor, press Remove block, then Save. Uninstalling the app removes the blocks from your theme.</p>
+    </div>
+    <div class="rt-card">
+      <h2 data-es="4. Elija cómo se hacen las etiquetas de devolución">4. Choose how return labels are made</h2>
+      <p data-es="En Configuración, use una de estas opciones:">In Settings, use one of these:</p>
+      <ul>
+        <li data-es="&lt;b&gt;Shippo o EasyPost&lt;/b&gt;: en Etiquetas de devolución, pulse Conectar Shippo (lo aprueba en Shippo y vuelve directamente), o Usar EasyPost y pegue su clave de API. Cuando usted aprueba una solicitud, la app compra la etiqueta de devolución prepagada más barata y se la envía al cliente por correo. El franqueo se cobra a su cuenta de la transportista."><b>Shippo or EasyPost</b>: under Return labels, press Connect Shippo (you approve it in Shippo and come straight back), or Use EasyPost and paste your API key. When you approve a request, the app buys the cheapest prepaid return label and e-mails it to the customer. Postage is charged to your carrier account.</li>
+        <li data-es="&lt;b&gt;WMS Cloud&lt;/b&gt;: en WMS Cloud, pulse Conectar WMS Cloud. Al aprobar una solicitud se abre su RMA en WMS Cloud y se compra la etiqueta prepagada, y los cambios usan su stock real por bin. Incluido en los planes Growth y Pro."><b>WMS Cloud</b>: under WMS Cloud, press Connect WMS Cloud. Approving a request opens its RMA in WMS Cloud and buys the prepaid label, and exchanges use your real bin stock. Part of the Growth and Pro plans.</li>
+        <li data-es="&lt;b&gt;Shopify Shipping&lt;/b&gt;: sin ninguna de las dos, usted compra la etiqueta en Shopify. La app le escribe cuando una devolución necesita etiqueta, con un botón al pedido, y la etiqueta vuelve sola a la app. Shopify Shipping está disponible en EE. UU., Canadá y algunos otros países."><b>Shopify Shipping</b>: with neither connected, you buy the label in Shopify. The app e-mails you when a return needs a label, with a button to the order, and the label comes back to the app by itself. Shopify Shipping is available in the US, Canada and a few other countries.</li>
+      </ul>
+      <p data-es="Se usa primero WMS Cloud y después Shippo o EasyPost. Una etiqueta de Shippo o EasyPost que nadie usa se reembolsa el día 25, tras un recordatorio al cliente el día 20, y la de una solicitud cancelada se reembolsa al momento.">WMS Cloud is used first, then Shippo or EasyPost. A Shippo or EasyPost label nobody uses is refunded on day 25, after a reminder to the customer on day 20, and a cancelled request’s label is refunded at once.</p>
+      <p data-es="También puede dejar que el cliente lo envíe por su cuenta: el portal ofrece «Prefiero enviarlo yo» con su dirección de devolución y le pide su número de rastreo.">You can also let customers ship it themselves: the portal offers “I’d rather ship it myself” with your return address and asks for their tracking number.</p>
+    </div>
+    <div class="rt-card">
+      <h2 data-es="5. Defina su política de devoluciones y su marca">5. Set your return policy and your brand</h2>
+      <p data-es="En Configuración → Política de devoluciones usted decide qué pueden devolver sus clientes y cuánto les cuesta. El portal la aplica. Los valores iniciales:">In Settings → Return policy you decide what customers can return and what it costs them. The portal enforces it. The defaults:</p>
+      <ul>
+        <li data-es="Plazo de devolución: 30 días, contados desde la entrega cuando Shopify la conoce y, si no, desde el envío.">Return window: 30 days, counted from delivery when Shopify knows it, else from shipping.</li>
+        <li data-es="Tarifa de reposición: 15 %, solo cuando el motivo es «Cambié de opinión». Usted elige los motivos.">Restocking fee: 15%, only when the reason is “Changed my mind”. You choose the reasons.</li>
+        <li data-es="Los daños deben avisarse en las 72 horas siguientes a la entrega, con fotos.">Damage must be reported within 72 hours of delivery, with photos.</li>
+        <li data-es="Los productos con la etiqueta final-sale no se pueden devolver. En Exclusiones agrega sus propias etiquetas, etiquetas de pedido y canales de venta; los pedidos de marketplaces como Amazon, eBay, Walmart, Etsy o TikTok Shop quedan excluidos.">Products tagged final-sale cannot be returned. Under Exclusions you add your own tags, order tags and sales channels; marketplace orders such as Amazon, eBay, Walmart, Etsy or TikTok Shop are excluded.</li>
+        <li data-es="Opciones: etiqueta de devolución gratis, solo Estados Unidos, reembolsos, cambios de talla/color, crédito de tienda y aprobación automática. El crédito de tienda está apagado hasta que usted lo active; puede agregar un bono, por defecto como máximo uno por cliente cada 12 meses, hasta $25.">Options: free return label, United States only, refunds, size/colour exchanges, store credit and automatic approval. Store credit is off until you turn it on; you can add a bonus, by default at most one bonus per customer every 12 months, up to $25.</li>
+      </ul>
+      <p data-es="En Configuración → Portal y marca, agregue su logo, el color del botón, el nombre de la tienda y el correo de soporte, y elija el enlace de su portal. Los cambios se aplican a las solicitudes nuevas.">In Settings → Portal &amp; branding, add your logo, button colour, store name and support e-mail, and choose your portal link. Changes apply to new requests.</p>
+    </div>
+    <div class="rt-card">
+      <h2 data-es="6. Automatización">6. Automation</h2>
+      <p data-es="Configuración → Automatización le ahorra clics. Nunca se aplica a los clientes que devuelven mucho.">Settings → Automation saves clicks. It never applies to frequent returners.</p>
+      <ul>
+        <li data-es="&lt;b&gt;Dejar que el cliente se quede con artículos de hasta ($)&lt;/b&gt;: cuando usted aprueba un reembolso o un crédito de tienda así de pequeño, el cliente se queda el artículo: sin etiqueta y sin costo de envío. Usted elige a qué motivos se aplica. 0 lo desactiva."><b>Let the customer keep items worth up to ($)</b>: when you approve a refund or store credit this small, the customer keeps the item: no label, no shipping cost. You choose the reasons it applies to. 0 turns it off.</li>
+        <li data-es="&lt;b&gt;Pagar automáticamente&lt;/b&gt;: cuando la transportista escanea la etiqueta de devolución o cuando llega la devolución. Se hace el reembolso, el crédito de tienda o el pedido de cambio, según lo que eligió el cliente. Un artículo que el cliente se queda se paga al aprobarlo."><b>Pay out automatically</b>: when the carrier scans the return label, or when the return arrives. The refund, store credit or exchange order is made as the customer chose. A kept item is paid out when it is approved.</li>
+        <li data-es="&lt;b&gt;Clientes que devuelven mucho&lt;/b&gt; (en Política de devoluciones): por defecto se marca a un cliente cuando llega a 3 solicitudes en los últimos 180 días. Para sus solicitudes nuevas, elija: solo marcarla en la bandeja, esperar siempre su revisión o no aceptar sus devoluciones en línea."><b>Frequent returners</b> (in Return policy): by default a customer is flagged when they reach 3 requests in the last 180 days. For their new requests choose: only mark it in the inbox, always wait for your review, or do not accept online returns from them.</li>
+      </ul>
+      <p data-es="Una etiqueta comprada con una clave de prueba de Shippo o EasyPost nunca se rastrea, así que nunca inicia un pago.">A label bought with a Shippo or EasyPost test key is never tracked, so it never starts a payout.</p>
+    </div>
+    <div class="rt-card">
+      <h2 data-es="7. Revise las devoluciones en la Bandeja de entrada">7. Review returns in the Inbox</h2>
+      <p data-es="Las solicitudes nuevas aparecen en la Bandeja de entrada, las más recientes primero. Haga clic en una para abrirla.">New requests show up in the Inbox, newest first. Click one to open it.</p>
+      <ol>
+        <li data-es="Pulse &lt;b&gt;Aprobar&lt;/b&gt; o &lt;b&gt;Rechazar&lt;/b&gt;. La nota para el cliente es opcional, y obligatoria para rechazar.">Press <b>Approve</b> or <b>Decline</b>. A note for the customer is optional, and required to decline.</li>
+        <li data-es="Con un servicio de etiquetas conectado, la etiqueta se compra y se envía por correo al aprobar. Con Shopify Shipping, pulse Crear etiqueta en Shopify.">With a label service connected, the label is bought and e-mailed when you approve. With Shopify Shipping, press Create label in Shopify.</li>
+        <li data-es="Siga el paquete: la solicitud pasa a En tránsito cuando la transportista escanea la etiqueta.">Follow the package: the request moves to In transit when the carrier scans the label.</li>
+        <li data-es="Cuando llegue, pulse &lt;b&gt;Marcar como recibida&lt;/b&gt;. Con WMS Cloud o Bins-USA Lite, los artículos vuelven al inventario.">When it arrives, press <b>Mark received</b>. With WMS Cloud or Bins-USA Lite the items go back in stock.</li>
+        <li data-es="Luego pulse &lt;b&gt;Reembolsar en Shopify&lt;/b&gt;, &lt;b&gt;Emitir crédito de tienda&lt;/b&gt; o &lt;b&gt;Crear pedido de cambio&lt;/b&gt;, según lo que eligió el cliente. Con los pagos automáticos activados, esto ocurre solo.">Then press <b>Refund in Shopify</b>, <b>Issue store credit</b> or <b>Create exchange order</b>, as the customer chose. With automatic payouts on, this happens by itself.</li>
+      </ol>
+      <p data-es="Filtre la lista por estado: Por revisar, Necesita etiqueta, Aprobada, Etiqueta lista, En tránsito, Recibida, Reembolsada, Crédito de tienda, Cambiada y más.">Filter the list by status: To review, Needs a label, Approved, Label ready, In transit, Received, Refunded, Store credit, Exchanged and more.</p>
+    </div>
+    <div class="rt-card">
+      <h2 data-es="8. Bloquee a un cliente">8. Block a customer</h2>
+      <p data-es="Abra una de sus solicitudes y pulse Bloquear a este cliente, o agregue su correo en Configuración → Política de devoluciones → Clientes bloqueados. Todavía puede ver sus pedidos y el seguimiento, pero no puede iniciar una devolución en línea, y sus solicitudes abiertas siguen igual. Pulse Desbloquear a este cliente para deshacerlo.">Open one of their requests and press Block this customer, or add their e-mail under Settings → Return policy → Blocked customers. They can still see their orders and tracking, but cannot start a return online, and their open requests stay as they are. Press Unblock this customer to undo it.</p>
+    </div>
+    <div class="rt-card">
+      <h2 data-es="9. Avisos por e-mail">9. E-mail notices</h2>
+      <p data-es="En Configuración → Avisos por e-mail, elija quién de su tienda se entera de las devoluciones y en qué idioma:">In Settings → E-mail notices, choose who at your store hears about returns, and in which language:</p>
+      <ul>
+        <li data-es="&lt;b&gt;Enviar los avisos a&lt;/b&gt;: hasta 3 correos, separados por comas. Vacío: su correo de soporte."><b>Send notices to</b>: up to 3 e-mails, separated by commas. Empty: your support e-mail.</li>
+        <li data-es="&lt;b&gt;Idioma de los avisos&lt;/b&gt;: cualquiera de los 16 idiomas."><b>Language of the notices</b>: any of the 16 languages.</li>
+        <li data-es="&lt;b&gt;Enviarme un e-mail por cada devolución nueva&lt;/b&gt;: los artículos, los motivos, lo que quiere el cliente y un botón a la devolución."><b>E-mail me about every new return</b>: the items, the reasons, what the customer wants and a button to the return.</li>
+        <li data-es="&lt;b&gt;Enviarme un e-mail cuando una devolución necesite etiqueta&lt;/b&gt;, para las etiquetas de Shopify Shipping, con un recordatorio después de las horas que usted fije."><b>E-mail me when a return needs a label</b>, for Shopify Shipping labels, with one reminder after the hours you set.</li>
+      </ul>
+      <p data-es="En E-mails de envío active los correos a sus clientes: Enviado, En reparto, Entregado y Problema de entrega, con su logo y su color. Con Enviado activado, apague la Confirmación de envío de Shopify para que el cliente reciba un solo correo.">Under Shipping e-mails you turn on the e-mails to your customers: Shipped, Out for delivery, Delivered and Delivery problem, with your logo and colour. With Shipped on, turn off Shopify’s own Shipping confirmation so customers get one e-mail.</p>
+    </div>
+    <div class="rt-card">
+      <h2 data-es="10. Kit de enlaces">10. Link kit</h2>
+      <p data-es="El Kit de enlaces tiene todo lo que sus clientes necesitan para encontrar su portal:">Link kit has everything customers need to find your portal:</p>
+      <ul>
+        <li data-es="El enlace de su portal y el de seguimiento, con botones para copiar y abrir.">Your portal link and your tracking link, with Copy and Open buttons.</li>
+        <li data-es="Un código QR de su portal, con Descargar QR.">A QR code for your portal, with Download QR.</li>
+        <li data-es="Texto para el correo de Confirmación de pedido de Shopify (un enlace «Iniciar una devolución o un cambio» con el número de pedido ya puesto), el de Confirmación de envío (un enlace «Rastrear su pedido») y el albarán (el enlace y el código QR de su portal). Shopify no deja que las apps los editen: pulse Copiar texto, luego Abrir en Shopify, y pegue.">Text for Shopify’s Order confirmation e-mail (a “Start a return or exchange” link with the order number filled in), the Shipping confirmation e-mail (a “Track your order” link) and the packing slip (your portal link and QR code). Shopify does not let apps edit these: press Copy text, then Open in Shopify, and paste.</li>
+        <li data-es="HTML del botón para cualquier otra página.">Button HTML for any other page.</li>
+      </ul>
+    </div>
+    <p data-es="Más respuestas en las &lt;a href=&quot;/returns-faq.html&quot;&gt;preguntas sobre Bins-USA Returns&lt;/a&gt;.">More answers in the <a href="/returns-faq.html">Bins-USA Returns FAQ</a>.</p>
+  </div>
+  <section class="rt-help">
+    <p data-es="¿Preguntas? Escríbanos a &lt;a href=&quot;mailto:sales@bins-usa.com&quot;&gt;sales@bins-usa.com&lt;/a&gt; o use el formulario de contacto. Respondemos en 24 horas, de lunes a viernes.">Questions? Write to <a href="mailto:sales@bins-usa.com">sales@bins-usa.com</a> or use the contact form. We reply within 24 hours, Monday to Friday.</p>
+    <a href="/contact.html" class="btn-plan basic" style="display:inline-block;padding:14px 28px;max-width:340px" data-es="Contáctenos">Contact us</a>
+  </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo"><img src="https://cdn.shopify.com/s/files/1/0598/3312/2968/files/logo-bins-Usa.png?v=1777043752" alt="Bins-USA" style="height:44px;object-fit:contain;background:#fff;padding:8px 14px;border-radius:10px;display:block;" /></div>
+      <div class="footer-links">
+        <a href="/features.html" data-es="Funciones">Features</a>
+        <a href="/pricing.html" data-es="Precios">Pricing</a>
+        <a href="/faq.html" data-es="Preguntas">FAQ</a>
+        <a href="/returns.html" data-es="Bins-USA Returns">Bins-USA Returns</a>
+        <a href="/blog/" data-es="Blog">Blog</a>
+        <a href="/accessibility.html" data-es="Accesibilidad">Accessibility</a>
+        <a href="/support.html" data-es="Soporte">Support</a>
+        <a href="/contact.html" data-es="Contacto">Contact</a>
+        <a href="/privacy.html" data-es="Privacidad">Privacy</a>
+        <a href="/terms.html" data-es="Términos">Terms</a>
+      </div>
+    </div>    <div class="footer-copy" data-es="© 2026 Bins-USA. Todos los derechos reservados. Hecho con ❤️ desde Kissimmee, Florida - USA, para comerciantes de Shopify.">© 2026 Bins-USA. All rights reserved. Made with ❤️ from Kissimmee, Florida - USA, for Shopify merchants.</div>
+  </footer>
+  <script src="/katya.js" defer></script>
+</body>
+</html>

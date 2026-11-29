@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <script src="/lang.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Returns changelog — Bins-USA</title>
+  <!-- Have I Been Pwned domain ownership: proves bins-usa.com is ours so breach
+       notifications for this domain reach us. Removing it un-verifies the domain. -->
+  <meta name="hibp-verify" content="dweb_a3cx516stk4rloobrm09oz3s" />
+  <meta name="description" content="What is new in Bins-USA Returns, newest first." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="https://cdn.shopify.com/s/files/1/0598/3312/2968/files/favicon_3502c043-d157-46db-b9b0-b9425a5402d8.png?v=1777043751" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; color: #1e293b; background: #fff; }
+
+    /* NAV */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: #fff; border-bottom: 2px solid #e2e8f0; box-shadow: 0 2px 0 0 #EAB308; padding: 0 40px; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 800; color: #1e293b; }
+    .nav-logo span { color: #EAB308; }
+    .nav-links { display: flex; gap: 32px; }
+    .nav-links a { text-decoration: none; color: #64748b; font-size: 14px; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: #1e293b; }
+    .nav-cta { background: #2563eb; color: #fff; padding: 10px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background 0.2s; }
+    .nav-cta:hover { background: #1d4ed8; }
+
+    /* HERO */
+    .hero { padding: 140px 40px 80px; text-align: center; background: linear-gradient(180deg, #f8fafc 0%, #fff 100%); }
+    .hero-badge { display: inline-block; background: #fef9c3; color: #854d0e; padding: 6px 16px; border-radius: 999px; font-size: 13px; font-weight: 600; margin-bottom: 24px; border: 1px solid #fde047; }
+    .hero h1 { font-size: clamp(36px, 6vw, 64px); font-weight: 800; line-height: 1.1; margin-bottom: 24px; }
+    .hero h1 span { color: #2563eb; }
+    .hero p { font-size: 20px; color: #64748b; max-width: 600px; margin: 0 auto 40px; line-height: 1.6; }
+    .hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary { background: #2563eb; color: #fff; padding: 16px 32px; border-radius: 10px; font-size: 16px; font-weight: 700; text-decoration: none; transition: all 0.2s; display: flex; align-items: center; gap: 8px; }
+    .btn-primary:hover { background: #1d4ed8; transform: translateY(-1px); }
+    .btn-secondary { background: #fff; color: #1e293b; padding: 16px 32px; border-radius: 10px; font-size: 16px; font-weight: 600; text-decoration: none; border: 2px solid #e2e8f0; transition: all 0.2s; }
+    .btn-secondary:hover { border-color: #2563eb; color: #2563eb; }
+    .hero-stats { display: flex; gap: 48px; justify-content: center; margin-top: 64px; flex-wrap: wrap; }
+    .hero-stat { text-align: center; }
+    .hero-stat strong { display: block; font-size: 32px; font-weight: 800; color: #1e293b; }
+    .hero-stat span { font-size: 14px; color: #64748b; }
+
+    /* FEATURES */
+    .section { padding: 80px 40px; max-width: 1200px; margin: 0 auto; }
+    .section-label { text-align: center; font-size: 13px; font-weight: 600; color: #2563eb; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px; }
+    .section-title { text-align: center; font-size: clamp(28px, 4vw, 40px); font-weight: 800; margin-bottom: 16px; }
+    .section-subtitle { text-align: center; font-size: 18px; color: #64748b; max-width: 600px; margin: 0 auto 64px; }
+    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .video-wrap { position: relative; width: 100%; max-width: 900px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; box-shadow: 0 16px 48px rgba(15,23,42,0.16); border: 1px solid #e2e8f0; }
+    .video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .feature-card { background: #f8fafc; border-radius: 16px; padding: 32px; border: 1px solid #e2e8f0; transition: all 0.2s; }
+    .feature-card:hover { border-color: #2563eb; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(37,99,235,0.1); }
+    .feature-icon { font-size: 36px; margin-bottom: 16px; }
+    .feature-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .feature-card p { font-size: 14px; color: #64748b; line-height: 1.6; }
+    .feature-badge { display: inline-block; background: #faf5ff; color: #7c3aed; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; margin-top: 12px; border: 1px solid #e9d5ff; }
+    .feature-badge.plus { background: #f0fdfa; color: #0f766e; border-color: #99f6e4; }
+    .feature-badge.basic { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+
+    /* HOW IT WORKS */
+    .how-section { background: #f8fafc; padding: 80px 40px; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; max-width: 1200px; margin: 0 auto; }
+    .step { text-align: center; }
+    .step-number { width: 56px; height: 56px; background: #2563eb; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 800; margin: 0 auto 20px; }
+    .step h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .step p { font-size: 14px; color: #64748b; line-height: 1.6; }
+
+    /* PRICING */
+    /* Five plans on one row on a desktop. auto-fit with a 250px floor dropped WMS Cloud
+       to a second line, which read as an afterthought rather than the top of the range.
+       Fixed five columns, a wider container and tighter padding keep them level; the
+       media queries below step down to 3, then 2, then 1 as the screen narrows. */
+    .pricing-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; max-width: 1600px; margin: 0 auto; align-items: stretch; }
+    .pricing-card { border-radius: 16px; padding: 28px 22px; border: 2px solid #e2e8f0; position: relative; display: flex; flex-direction: column; }
+    @media (max-width: 1560px) { .pricing-grid { grid-template-columns: repeat(3, 1fr); max-width: 1100px; } }
+    @media (max-width: 1000px) { .pricing-grid { grid-template-columns: repeat(2, 1fr); max-width: 760px; } }
+    @media (max-width: 700px)  { .pricing-grid { grid-template-columns: 1fr; max-width: 420px; } }
+    .pricing-card.popular { border-color: #2563eb; background: #eff6ff; }
+    .pricing-card.plus { border-color: #0d9488; background: #f0fdfa; }
+    .pricing-card.pro { border-color: #9333ea; background: #faf5ff; }
+    .pricing-card.enterprise { border-color: #EAB308; background: #fefce8; }
+    .pricing-badge { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: #2563eb; color: #fff; padding: 4px 16px; border-radius: 999px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+    .pricing-badge.plus { background: #0d9488; }
+    .pricing-badge.pro { background: #9333ea; }
+    .pricing-badge.enterprise { background: #EAB308; color: #1e293b; }
+    .pricing-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
+    /* Fixed heights per zone so the feature lists all start on the same line. Without
+       them WMS Cloud (no price) and Free (no annual line) shift everything up. */
+    .price { font-size: 42px; font-weight: 800; margin: 16px 0 4px; min-height: 56px; }
+    .price span { font-size: 16px; font-weight: 500; color: #64748b; }
+    .price-note { font-size: 13px; color: #64748b; margin: -2px 0 14px; min-height: 18px; }
+    .pricing-desc { font-size: 13px; color: #64748b; margin-bottom: 20px; line-height: 1.45; min-height: 56px; }
+    .pricing-features { list-style: none; margin-bottom: 24px; flex: 1; }
+    .pricing-features li { font-size: 13px; padding: 5px 0; line-height: 1.4; border-bottom: 1px solid rgba(0,0,0,0.05); display: flex; align-items: center; gap: 8px; }
+    .pricing-features li:last-child { border-bottom: none; }
+    .btn-plan { display: block; text-align: center; padding: 14px; border-radius: 10px; font-size: 15px; font-weight: 700; text-decoration: none; transition: all 0.2s; margin-top: auto; }
+    .btn-plan.basic { background: #2563eb; color: #fff; }
+    .btn-plan.basic:hover { background: #1d4ed8; }
+    .btn-plan.pro { background: #9333ea; color: #fff; }
+    .btn-plan.pro:hover { background: #7c3aed; }
+    .btn-plan.enterprise { background: #EAB308; color: #1e293b; }
+    .btn-plan.enterprise:hover { background: #ca8a04; }
+
+    /* FAQ */
+    .faq-section { background: #f8fafc; padding: 80px 40px; }
+    .faq-grid { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+    .faq-item { background: #fff; border-radius: 12px; padding: 24px; border: 1px solid #e2e8f0; }
+    .faq-item h4 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .faq-item p { font-size: 14px; color: #64748b; line-height: 1.6; }
+
+    /* FOOTER */
+    footer { background: #1e293b; color: #fff; padding: 48px 40px; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; }
+    .footer-logo { font-size: 20px; font-weight: 800; }
+    .footer-logo span { color: #EAB308; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+    .footer-links a { color: #94a3b8; font-size: 14px; text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: #fff; }
+    .footer-copy { color: #64748b; font-size: 13px; width: 100%; text-align: center; margin-top: 24px; border-top: 1px solid #334155; padding-top: 24px; }
+
+    @media (max-width: 768px) {
+      nav { padding: 0 20px; }
+      .nav-links { display: none; }
+      .hero { padding: 100px 20px 60px; }
+      .section { padding: 60px 20px; }
+      .how-section, .faq-section { padding: 60px 20px; }
+      footer { padding: 40px 20px; }
+    }
+
+    /* ── Accessibility (WCAG 2.2 AA) ── */
+    .skip-link { position: absolute; left: -9999px; top: 0; z-index: 100000; background: #2563eb; color: #fff; padding: 10px 16px; border-radius: 0 0 8px 0; font: 700 14px/1 'Inter', system-ui, sans-serif; text-decoration: none; }
+    .skip-link:focus { left: 0; }
+    a:focus-visible, button:focus-visible, [tabindex]:focus-visible, iframe:focus-visible { outline: 3px solid #1e3a8a; outline-offset: 2px; border-radius: 4px; }
+    .a11y-contrast { filter: contrast(1.25); }
+    .a11y-links a { text-decoration: underline !important; }
+    .a11y-reduce *, .a11y-reduce *::before, .a11y-reduce *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+    #a11y-btn { position: fixed; left: 20px; bottom: 20px; z-index: 99990; width: 52px; height: 52px; border-radius: 50%; border: none; cursor: pointer; background: #1e3a8a; color: #fff; font-size: 26px; box-shadow: 0 10px 30px rgba(15,23,42,.35); }
+    #a11y-panel { position: fixed; left: 20px; bottom: 84px; z-index: 99991; width: 288px; max-width: calc(100vw - 40px); background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; box-shadow: 0 24px 60px rgba(0,0,0,.3); padding: 16px; color: #0f172a; font-size: 14px; }
+    #a11y-panel h2 { font-size: 16px; margin: 0 0 12px; }
+    .a11y-row { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 11px 13px; margin-bottom: 8px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; cursor: pointer; font-size: 14px; font-weight: 700; color: #1e293b; }
+    .a11y-row[aria-pressed=true] { border-color: #2563eb; background: #eff6ff; }
+    .a11y-size { flex: 1; padding: 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; font-size: 16px; font-weight: 800; cursor: pointer; }
+    .a11y-reset { width: 100%; margin-top: 6px; padding: 10px; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; font-weight: 700; color: #475569; cursor: pointer; }
+    .a11y-statement { max-width: 760px; margin: 0 auto; padding: 0 20px 40px; color: #64748b; font-size: 13.5px; line-height: 1.6; text-align: center; }
+    .a11y-statement h2 { color: #1e293b; font-size: 18px; margin-bottom: 8px; }
+    .a11y-statement a { color: #2563eb; }
+
+    /* RETURNS (Bins-USA Returns pages) */
+    .rt-subnav { margin-top: 64px; background: #fff; border-bottom: 1px solid #e2e8f0; padding: 12px 40px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; }
+    .rt-subnav a { color: #64748b; font-size: 14px; font-weight: 600; text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+    .rt-subnav a:hover { color: #1e293b; }
+    .rt-subnav a.on { color: #1e293b; border-bottom-color: #EAB308; }
+    .rt-hero { padding-top: 72px; }
+    .rt-note { font-size: 14px !important; color: #64748b; margin: 20px auto 0 !important; }
+    .rt-doc { max-width: 860px; margin: 0 auto; padding: 56px 40px 24px; }
+    .rt-doc > h1 { font-size: clamp(30px, 5vw, 44px); font-weight: 800; line-height: 1.15; margin-bottom: 14px; }
+    .rt-doc > p.lead { font-size: 18px; color: #64748b; line-height: 1.6; margin-bottom: 32px; }
+    .rt-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; margin-bottom: 20px; }
+    .rt-card h2 { font-size: 20px; font-weight: 800; margin-bottom: 10px; }
+    .rt-card p, .rt-card li { font-size: 15px; color: #475569; line-height: 1.65; }
+    .rt-card p + p, .rt-card p + ul, .rt-card p + ol, .rt-card ul + p, .rt-card ol + p { margin-top: 10px; }
+    .rt-card ul, .rt-card ol { padding-left: 1.3em; }
+    .rt-card li + li { margin-top: 6px; }
+    .rt-card a, .faq-item a, .rt-doc a { color: #2563eb; }
+    .rt-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .rt-link { display: block; text-decoration: none; color: inherit; background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; transition: all 0.2s; }
+    .rt-link:hover { border-color: #2563eb; box-shadow: 0 8px 24px rgba(37,99,235,0.1); }
+    .rt-link h3 { font-size: 17px; font-weight: 700; margin-bottom: 6px; color: #1e293b; }
+    .rt-link p { font-size: 14px; color: #64748b; line-height: 1.6; }
+    .rt-entry { border-left: 3px solid #EAB308; padding: 4px 0 4px 20px; margin-bottom: 32px; }
+    .rt-date { display: inline-block; background: #fef9c3; color: #854d0e; border: 1px solid #fde047; border-radius: 999px; padding: 3px 12px; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+    .rt-entry h2 { font-size: 19px; font-weight: 800; margin-bottom: 8px; }
+    .rt-entry li { font-size: 15px; color: #475569; line-height: 1.65; }
+    .rt-entry ul { padding-left: 1.3em; }
+    .rt-entry li + li { margin-top: 6px; }
+    .rt-help { text-align: center; padding: 8px 20px 64px; }
+    .rt-help p { color: #64748b; font-size: 15px; margin-bottom: 18px; line-height: 1.6; }
+    #returns-video { margin: 0 auto 0; }
+    @media (max-width: 768px) {
+      .rt-subnav { padding: 10px 16px; gap: 6px 16px; }
+      .rt-hero { padding-top: 48px; }
+      .rt-doc { padding: 40px 16px 16px; }
+      .rt-card { padding: 20px 18px; }
+    }
+  </style>
+<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-716NJK0VCG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-716NJK0VCG');
+  </script>
+  <!-- hreflang:start -->
+  <link rel="alternate" hreflang="en" href="https://bins-usa.com/returns-changelog.html" />
+  <link rel="alternate" hreflang="es" href="https://bins-usa.com/es/returns-changelog.html" />
+  <link rel="alternate" hreflang="fr" href="https://bins-usa.com/fr/returns-changelog.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://bins-usa.com/pt-BR/returns-changelog.html" />
+  <link rel="alternate" hreflang="de" href="https://bins-usa.com/de/returns-changelog.html" />
+  <link rel="alternate" hreflang="it" href="https://bins-usa.com/it/returns-changelog.html" />
+  <link rel="alternate" hreflang="nl" href="https://bins-usa.com/nl/returns-changelog.html" />
+  <link rel="alternate" hreflang="ja" href="https://bins-usa.com/ja/returns-changelog.html" />
+  <link rel="alternate" hreflang="ko" href="https://bins-usa.com/ko/returns-changelog.html" />
+  <link rel="alternate" hreflang="zh" href="https://bins-usa.com/zh/returns-changelog.html" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://bins-usa.com/zh-Hant/returns-changelog.html" />
+  <link rel="alternate" hreflang="hi" href="https://bins-usa.com/hi/returns-changelog.html" />
+  <link rel="alternate" hreflang="bn" href="https://bins-usa.com/bn/returns-changelog.html" />
+  <link rel="alternate" hreflang="ur" href="https://bins-usa.com/ur/returns-changelog.html" />
+  <link rel="alternate" hreflang="ar" href="https://bins-usa.com/ar/returns-changelog.html" />
+  <link rel="alternate" hreflang="he" href="https://bins-usa.com/he/returns-changelog.html" />
+  <link rel="alternate" hreflang="x-default" href="https://bins-usa.com/returns-changelog.html" />
+<!-- hreflang:end -->
+  <link rel="canonical" href="https://bins-usa.com/returns-changelog.html" />
+</head><body>
+  <a class="skip-link" href="#maincontent" data-es="Ir al contenido">Skip to content</a>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo"><img src="https://cdn.shopify.com/s/files/1/0598/3312/2968/files/logo-bins-Usa.png?v=1777043752" alt="Bins-USA" style="height:56px;object-fit:contain;" /></div>
+    <div class="nav-links">
+      <a href="/" data-es="Inicio">Home</a>
+      <a href="/demo.html" data-es="Demo">Demo</a>
+      <a href="/features.html" data-es="Funciones">Features</a>
+      <a href="/how-it-works.html" data-es="Cómo funciona">How it works</a>
+      <a href="/pricing.html" data-es="Precios">Pricing</a>
+      <a href="/faq.html" data-es="Preguntas">FAQ</a>
+      <a href="/blog/" data-es="Blog">Blog</a>
+    </div>
+    <div style="display:flex;align-items:center;gap:12px">
+      <select id="langPick" aria-label="Language"
+              style="padding:6px 10px;border:1px solid #e2e8f0;border-radius:8px;background:#fff;cursor:pointer;font-size:13px;font-weight:700;color:#1e293b;max-width:170px"></select>
+    </div>
+  </nav>
+
+  <main id="maincontent" tabindex="-1">
+  <div class="rt-subnav" role="navigation">
+    <a href="/returns.html" data-es="Bins-USA Returns">Bins-USA Returns</a>
+    <a href="/returns-guide.html" data-es="Guía de configuración de Returns">Returns setup guide</a>
+    <a href="/returns-faq.html" data-es="Preguntas sobre Returns">Returns FAQ</a>
+    <a href="/returns-changelog.html" class="on" aria-current="page" data-es="Novedades de Returns">Returns changelog</a>
+  </div>
+  <div class="rt-doc">
+    <div class="section-label" style="text-align:left" data-es="Bins-USA Returns">Bins-USA Returns</div>
+    <h1 data-es="Novedades de Bins-USA Returns">What’s new in Bins-USA Returns</h1>
+    <p class="lead" data-es="Cada mejora, de la más reciente a la más antigua.">Every improvement, newest first.</p>
+    <article class="rt-entry">
+      <div class="rt-date" data-es="28 de noviembre de 2026">28 November 2026</div>
+      <h2 data-es="Automatización, clientes que devuelven mucho y avisos en su idioma">Automation, frequent returners and notices in your language</h2>
+      <ul>
+        <li data-es="Reembolsos sin devolución: el cliente se queda los artículos de poco valor y recibe igual su reembolso o crédito de tienda.">Returnless refunds: customers keep low-value items and still get their refund or store credit.</li>
+        <li data-es="Pagos automáticos cuando la transportista escanea por primera vez la etiqueta o cuando llega la devolución.">Automatic payouts when the carrier first scans the return label or when the return arrives.</li>
+        <li data-es="Clientes que devuelven mucho: elija solo marcarlos, dejar sus solicitudes en espera de su revisión o no aceptar sus devoluciones en línea. Una lista de clientes bloqueados.">Frequent returners: choose to only mark them, hold their requests for your review or not accept online returns from them. A list of blocked customers.</li>
+        <li data-es="Avisos a la tienda en el idioma que usted elija.">Store notices in the language you choose.</li>
+        <li data-es="Un correo a su tienda por cada devolución nueva, a hasta 3 direcciones.">An e-mail to your store for every new return, to up to 3 addresses.</li>
+      </ul>
+    </article>
+    <article class="rt-entry">
+      <div class="rt-date" data-es="28 de noviembre de 2026">28 November 2026</div>
+      <h2 data-es="La moneda del cliente y un nuevo panel de inicio">The customer’s currency and a new Home dashboard</h2>
+      <ul>
+        <li data-es="Estimaciones, reembolsos y crédito de tienda en la moneda en que pagó el cliente.">Estimates, refunds and store credit in the currency the customer paid in.</li>
+        <li data-es="Un panel de inicio con gráficos y periodos (hoy, ayer, de 7 a 180 días, un año, este mes o el anterior, este año o el anterior, o sus propias fechas), y gráficos en Informes.">A Home dashboard with charts and periods (today, yesterday, 7 to 180 days, a year, this or last month and year, or your own dates), and charts in Reports.</li>
+        <li data-es="Un diseño nuevo con menú a la izquierda: Guía de configuración, Guía del usuario, Contáctenos y Déjenos una reseña.">A new layout with a left menu: Setup guide, User guide, Contact us and Review us.</li>
+      </ul>
+    </article>
+    <article class="rt-entry">
+      <div class="rt-date" data-es="28 de noviembre de 2026">28 November 2026</div>
+      <h2 data-es="Mejores cambios, límites del bono y 16 idiomas">Better exchanges, bonus limits and 16 languages</h2>
+      <ul>
+        <li data-es="Los cambios muestran el producto con su foto y cada talla y color con stock. La misma talla y el mismo color, solo si el artículo llegó dañado.">Exchanges show the product with its photo and every size and colour in stock. The same size and colour only when the item arrived damaged.</li>
+        <li data-es="Un límite del bono de crédito de tienda por cliente: por defecto un bono cada 12 meses, hasta $25.">A limit on the store-credit bonus per customer: by default one bonus every 12 months, up to $25.</li>
+        <li data-es="El portal, los correos y la app en 16 idiomas.">The portal, the e-mails and the app in 16 languages.</li>
+      </ul>
+    </article>
+    <article class="rt-entry">
+      <div class="rt-date" data-es="28 de noviembre de 2026">28 November 2026</div>
+      <h2 data-es="Bins-USA Lite y su propia cuenta de Shippo o EasyPost">Bins-USA Lite and your own Shippo or EasyPost account</h2>
+      <ul>
+        <li data-es="Con Bins-USA Lite, las devoluciones que marca como recibidas vuelven al inventario, en la lista Sin asignar de Lite.">With Bins-USA Lite, returns you mark received go back in stock, in Lite’s Unassigned list.</li>
+        <li data-es="Etiquetas de devolución con su propia cuenta de Shippo o EasyPost: se compra la tarifa más barata al aprobar, y las etiquetas sin usar se reembolsan.">Return labels with your own Shippo or EasyPost account: the cheapest rate is bought when you approve, and unused labels are refunded.</li>
+        <li data-es="Las tiendas con Bins-USA Lite Pro pueden comprar etiquetas de envío con la transportista conectada en Bins-USA Returns.">Bins-USA Lite Pro stores can buy shipping labels with the carrier connected in Bins-USA Returns.</li>
+      </ul>
+    </article>
+    <article class="rt-entry">
+      <div class="rt-date" data-es="28 de noviembre de 2026">28 November 2026</div>
+      <h2 data-es="Etiquetas de Shopify Shipping y configuración con un clic">Shopify Shipping labels and one-click setup</h2>
+      <ul>
+        <li data-es="Las tiendas sin WMS Cloud pueden comprar las etiquetas de devolución en Shopify con Shopify Shipping; la etiqueta vuelve sola a la app.">Stores without WMS Cloud can buy return labels in Shopify with Shopify Shipping; the label comes back to the app by itself.</li>
+        <li data-es="Prepare su tienda con un clic: enlaces en el menú, una página de devoluciones y botones en el tema, cada uno con una marca verde cuando está hecho.">Set up your store in one click: store menu links, a Returns page and theme buttons, each with a green check when it is done.</li>
+        <li data-es="Conecte WMS Cloud sin clave de API.">Connect WMS Cloud without an API key.</li>
+      </ul>
+    </article>
+    <article class="rt-entry">
+      <div class="rt-date" data-es="28 de noviembre de 2026">28 November 2026</div>
+      <h2 data-es="Seguimiento de pedidos y planes">Order tracking and plans</h2>
+      <ul>
+        <li data-es="Seguimiento de pedidos: los envíos en el portal, una página de seguimiento, correos de envío, una pestaña Rastreo y un botón de seguimiento para su tema.">Order tracking: shipments on the portal, a tracking page, shipping e-mails, a Tracking tab and a Track order button for your theme.</li>
+        <li data-es="Planes Free, Starter, Growth y Pro, con 14 días de prueba gratis en los planes de pago.">Plans Free, Starter, Growth and Pro, with a 14-day free trial on paid plans.</li>
+      </ul>
+    </article>
+    <article class="rt-entry">
+      <div class="rt-date" data-es="28 de noviembre de 2026">28 November 2026</div>
+      <h2 data-es="Reembolsos, crédito de tienda y cambios en Shopify">Refunds, store credit and exchanges in Shopify</h2>
+      <ul>
+        <li data-es="Reembolsos, crédito de tienda de Shopify con bono opcional y pedidos de cambio, creados en Shopify desde la Bandeja de entrada.">Refunds, Shopify store credit with an optional bonus, and exchange orders, created in Shopify from the Inbox.</li>
+        <li data-es="Conexión con WMS Cloud: stock real por bin para los cambios, RMA y etiquetas de devolución prepagadas.">WMS Cloud connection: real bin stock for exchanges, RMAs and prepaid return labels.</li>
+        <li data-es="Correos al cliente en cada paso de su devolución.">E-mails to customers at each step of their return.</li>
+        <li data-es="Un informe de por qué devuelven los clientes, y una marca para los clientes que devuelven mucho.">A report of why customers return, and a flag for customers who return a lot.</li>
+        <li data-es="Un portal y una app más claros.">A cleaner portal and app.</li>
+      </ul>
+    </article>
+    <article class="rt-entry">
+      <div class="rt-date" data-es="27 de noviembre de 2026">27 November 2026</div>
+      <h2 data-es="Primera versión">First version</h2>
+      <ul>
+        <li data-es="Un portal de devoluciones para cada tienda, con su propio enlace, un botón para el tema, texto para los correos y un código QR.">A returns portal for each store, with its own link, a theme button, text for e-mails and a QR code.</li>
+        <li data-es="Su política de devoluciones revisada sola: plazo, etiquetas de venta final, motivos y tarifa de reposición.">Your return policy checked automatically: return window, final-sale tags, reasons and restocking fee.</li>
+        <li data-es="El nombre, el correo y el logo de su tienda en el portal.">Your store name, e-mail and logo on the portal.</li>
+        <li data-es="Una &lt;a href=&quot;https://returns.binsusa.com/privacy&quot;&gt;política de privacidad&lt;/a&gt; y borrado automático de los datos personales antiguos.">A <a href="https://returns.binsusa.com/privacy">privacy policy</a> and automatic clean-up of old personal data.</li>
+      </ul>
+    </article>
+  </div>
+  <section class="rt-help">
+    <p data-es="¿Preguntas? Escríbanos a &lt;a href=&quot;mailto:sales@bins-usa.com&quot;&gt;sales@bins-usa.com&lt;/a&gt; o use el formulario de contacto. Respondemos en 24 horas, de lunes a viernes.">Questions? Write to <a href="mailto:sales@bins-usa.com">sales@bins-usa.com</a> or use the contact form. We reply within 24 hours, Monday to Friday.</p>
+    <a href="/contact.html" class="btn-plan basic" style="display:inline-block;padding:14px 28px;max-width:340px" data-es="Contáctenos">Contact us</a>
+  </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo"><img src="https://cdn.shopify.com/s/files/1/0598/3312/2968/files/logo-bins-Usa.png?v=1777043752" alt="Bins-USA" style="height:44px;object-fit:contain;background:#fff;padding:8px 14px;border-radius:10px;display:block;" /></div>
+      <div class="footer-links">
+        <a href="/features.html" data-es="Funciones">Features</a>
+        <a href="/pricing.html" data-es="Precios">Pricing</a>
+        <a href="/faq.html" data-es="Preguntas">FAQ</a>
+        <a href="/returns.html" data-es="Bins-USA Returns">Bins-USA Returns</a>
+        <a href="/blog/" data-es="Blog">Blog</a>
+        <a href="/accessibility.html" data-es="Accesibilidad">Accessibility</a>
+        <a href="/support.html" data-es="Soporte">Support</a>
+        <a href="/contact.html" data-es="Contacto">Contact</a>
+        <a href="/privacy.html" data-es="Privacidad">Privacy</a>
+        <a href="/terms.html" data-es="Términos">Terms</a>
+      </div>
+    </div>    <div class="footer-copy" data-es="© 2026 Bins-USA. Todos los derechos reservados. Hecho con ❤️ desde Kissimmee, Florida - USA, para comerciantes de Shopify.">© 2026 Bins-USA. All rights reserved. Made with ❤️ from Kissimmee, Florida - USA, for Shopify merchants.</div>
+  </footer>
+  <script src="/katya.js" defer></script>
+</body>
+</html>

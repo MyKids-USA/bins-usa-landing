@@ -42,7 +42,9 @@ const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const SITE = 'https://bins-usa.com';
 const LANGS = ['en', 'es', 'fr', 'pt-BR', 'de', 'it', 'nl', 'ja', 'ko', 'zh', 'zh-Hant', 'hi', 'bn', 'ur', 'ar', 'he'];
 const RTL = ['ar', 'he', 'ur'];
-const PAGES = ['index.html', 'demo.html', 'features.html', 'how-it-works.html', 'pricing.html', 'faq.html', 'support.html', 'contact.html'];
+const PAGES = ['index.html', 'demo.html', 'features.html', 'how-it-works.html', 'pricing.html', 'faq.html', 'support.html', 'contact.html',
+  // Bins-USA Returns, linked from its Shopify App Store listing (FAQ, changelog, tutorial, docs).
+  'returns.html', 'returns-guide.html', 'returns-faq.html', 'returns-changelog.html'];
 const SPANISH_TOO = ['privacy.html', 'terms.html', 'accessibility.html'];
 const POSTS = JSON.parse(fs.readFileSync(path.join(ROOT, 'blog', 'posts.json'), 'utf8'));
 const BLOG = ['blog/index.html', ...POSTS.map(p => `blog/${p.slug}.html`)];
@@ -52,7 +54,16 @@ const slugOf = p => p.slice(5, -5);
 const STORE_LOCALE = { es: 'es', fr: 'fr', 'pt-BR': 'pt-BR', de: 'de', it: 'it', nl: 'nl', ja: 'ja', ko: 'ko', zh: 'zh-CN', 'zh-Hant': 'zh-TW' };
 // <title> of each page: the English page name is its nav label.
 const TITLE_KEY = { 'demo.html': 'Demo', 'features.html': 'Features', 'how-it-works.html': 'How it works', 'pricing.html': 'Pricing',
-  'faq.html': 'FAQ', 'support.html': 'Support', 'contact.html': 'Contact', 'privacy.html': 'Privacy', 'terms.html': 'Terms', 'accessibility.html': 'Accessibility' };
+  'faq.html': 'FAQ', 'support.html': 'Support', 'contact.html': 'Contact', 'privacy.html': 'Privacy', 'terms.html': 'Terms', 'accessibility.html': 'Accessibility',
+  'returns.html': 'Bins-USA Returns', 'returns-guide.html': 'Returns setup guide', 'returns-faq.html': 'Returns FAQ', 'returns-changelog.html': 'Returns changelog' };
+// <meta name="description"> of a page about something other than Lite, keyed in each dictionary's extra
+// (the English page has the same text); every other page gets Lite's.
+const DESC_KEY = {
+  'returns.html': 'Bins-USA Returns: returns and exchanges for Shopify with your own branded portal, prepaid return labels, refunds, store credit and exchanges.',
+  'returns-guide.html': 'How to set up Bins-USA Returns: install, add the theme blocks, connect return labels, set your policy and automation, and review returns.',
+  'returns-faq.html': 'Questions and answers about Bins-USA Returns: return window, final sale, exchanges, store credit, currencies, labels, automation and privacy.',
+  'returns-changelog.html': 'What is new in Bins-USA Returns, newest first.',
+};
 
 const pagesFor = l => (l === 'en' || l === 'es' ? [...PAGES, ...SPANISH_TOO, ...BLOG] : [...PAGES, ...BLOG]);
 const urlFor = (l, p) => `${SITE}/${l === 'en' ? '' : l + '/'}${p.replace(/(^|\/)index\.html$/, '$1')}`;
@@ -167,7 +178,7 @@ function build(lang, page, dict, blog) {
     html = html.replace(/<title>[^<]*—\s*Bins-USA<\/title>/, `<title>${name} — Bins-USA</title>`);
   }
   if (!isBlog(page)) html = html.replace(/<meta name="description" content="[^"]*"/,
-    `<meta name="description" content="${escAttr(ex('Organize your Shopify warehouse with bins, scan products, generate pick lists, and track inventory — all in one app.'))}"`);
+    `<meta name="description" content="${escAttr(ex(DESC_KEY[page] || 'Organize your Shopify warehouse with bins, scan products, generate pick lists, and track inventory — all in one app.'))}"`);
   html = html.replace('aria-label="Language"', `aria-label="${escAttr(ex('Language'))}"`);
 
   // Links to pages that exist in this language stay in it; outside Spanish, the legal
