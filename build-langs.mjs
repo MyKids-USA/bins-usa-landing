@@ -31,7 +31,7 @@ const DEMO_VIDEO = {
   ko: 'ZOJ-cWRMDHg',
   nl: 'XKBmNu-UfOc',
   ur: 'Mm7fvF2YvIA',
-  zh: 'QVuq4-b0oFw',
+  zh: 'q6-pgffoSww',
   'zh-Hant': 'ovQSpSbyY-k',
   hi: '9PbYkzR28aI',
   bn: 'x_RexsT5rB8',
