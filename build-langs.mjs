@@ -27,7 +27,7 @@ const DEMO_VIDEO = {
   'pt-BR': 'LHjwwUKv9PE',
   de: 'j9bfF53aaBY',
   it: 'ZiJAdd9RV_A',
-  ja: 'W3guYilLL3M',
+  ja: '0JVGzUh0oDw',
   ko: 'TFrmNQ4UT6U',
   nl: 'P574HuMmsiU',
   ur: 'L9hQ_IhoQqQ',
