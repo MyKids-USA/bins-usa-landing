@@ -33,7 +33,7 @@ const DEMO_VIDEO = {
   ur: 'L9hQ_IhoQqQ',
   zh: 'QVuq4-b0oFw',
   'zh-Hant': 'Lv6e_9Q6K3A',
-  hi: 'Jan7ggU2feM',
+  hi: '9PbYkzR28aI',
   bn: 'x_RexsT5rB8',
 };
 import path from 'node:path';
