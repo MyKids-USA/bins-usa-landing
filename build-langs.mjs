@@ -30,7 +30,7 @@ const DEMO_VIDEO = {
   ja: '0JVGzUh0oDw',
   ko: 'ZOJ-cWRMDHg',
   nl: 'XKBmNu-UfOc',
-  ur: 'L9hQ_IhoQqQ',
+  ur: 'Mm7fvF2YvIA',
   zh: 'QVuq4-b0oFw',
   'zh-Hant': 'Lv6e_9Q6K3A',
   hi: '9PbYkzR28aI',
