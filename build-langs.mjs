@@ -22,7 +22,7 @@ import fs from 'node:fs';
 // The Lite promo video per language, by YouTube id (Aharon uploads each one; 28 Oct 2026: French).
 const DEMO_VIDEO = {
   fr: 'u-xNItm3RFA',
-  he: 'cMEuFyPRQG8',
+  he: '45Wy5GZfjxs',
   ar: 'zYKBKaFih-Y',
   'pt-BR': 'LHjwwUKv9PE',
   de: 'j9bfF53aaBY',
