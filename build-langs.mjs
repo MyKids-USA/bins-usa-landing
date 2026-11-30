@@ -23,7 +23,7 @@ import fs from 'node:fs';
 const DEMO_VIDEO = {
   fr: 'qpMWMeiAawo',
   he: 'cMEuFyPRQG8',
-  ar: '4dJO_TXoZCM',
+  ar: 'zYKBKaFih-Y',
   'pt-BR': 'LHjwwUKv9PE',
   de: 'j9bfF53aaBY',
   it: 'lvCx_9bbkGs',
@@ -34,7 +34,7 @@ const DEMO_VIDEO = {
   zh: 'QVuq4-b0oFw',
   'zh-Hant': 'Lv6e_9Q6K3A',
   hi: 'Jan7ggU2feM',
-  bn: 'eTI26YL1kHA',
+  bn: 'x_RexsT5rB8',
 };
 import path from 'node:path';
 
