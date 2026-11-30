@@ -23,7 +23,7 @@ import fs from 'node:fs';
 const DEMO_VIDEO = {
   fr: 'qpMWMeiAawo',
   he: 'cMEuFyPRQG8',
-  ar: '4dJO_TXoZCM',
+  ar: 'zYKBKaFih-Y',
   'pt-BR': 'LHjwwUKv9PE',
   de: 'j9bfF53aaBY',
   it: 'lvCx_9bbkGs',
