@@ -32,7 +32,7 @@ const DEMO_VIDEO = {
   nl: 'XKBmNu-UfOc',
   ur: 'Mm7fvF2YvIA',
   zh: 'QVuq4-b0oFw',
-  'zh-Hant': 'Lv6e_9Q6K3A',
+  'zh-Hant': 'ovQSpSbyY-k',
   hi: '9PbYkzR28aI',
   bn: 'x_RexsT5rB8',
 };
