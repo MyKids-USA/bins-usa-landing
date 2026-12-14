@@ -12,7 +12,7 @@
   window.__katyaLoaded = true;
 
   var API = 'https://bins-usa-backend.onrender.com';
-  var SDK_URL = 'https://unpkg.com/@heygen/liveavatar-web-sdk@0.0.18/dist/index.umd.js';
+  var SDK_URL = 'https://unpkg.com/@heygen/liveavatar-web-sdk@0.0.23/dist/index.umd.js';
   // The page's own language (one of sixteen). The typed chat answers in it, and the
   // video call opens in it: LiveAvatar fixes a call's language when it starts, so the
   // backend picks her voice, her greeting and what she listens for from this. A
@@ -255,7 +255,7 @@
       var SDK = out[0], data = out[1];
       if (!data || !data.session_token) throw new Error('token');
 
-      session = new SDK.LiveAvatarSession(data.session_token, {});
+      session = new SDK.LiveAvatarSession(data.session_token, { voiceChat: { autoStart: false } });
       session.on('session.stream_ready', function () {
         session.attach(el.video);
         el.stage.style.display = 'block';
